@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T08:38:34Z",
+  "generatedAt": "2026-11-29T08:15:50Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-11-28T08:38:32Z",
+      "fetchedAt": "2026-11-29T08:15:49Z",
       "error": null,
       "highlights": [
         {
-          "text": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-          "value": 239,
-          "url": "https://unkernel.dev"
+          "text": "Attention Kmart shoppers – music played over the store PA",
+          "value": 236,
+          "url": "https://www.attentionshoppers.net/"
         },
         {
-          "text": "Loom seamlessly combines weaving, knitting and braiding",
-          "value": 75,
-          "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding"
+          "text": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+          "value": 23,
+          "url": "https://arxiv.org/abs/2609.37693"
         },
         {
-          "text": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-          "value": 350,
-          "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+          "text": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+          "value": 39,
+          "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
         },
         {
-          "text": "The Balatro Timeline",
-          "value": 310,
-          "url": "https://localthunk.com/blog/balatro-timeline-3aarh"
+          "text": "People who refuse to let their gadgets die",
+          "value": 43,
+          "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/"
         },
         {
-          "text": "GPT 6.2 Astra Solves a Historical Mystery",
-          "value": 432,
-          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+          "text": "Optimizing Rustc's next trait solver",
+          "value": 96,
+          "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
         },
         {
-          "text": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-          "value": 44,
-          "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona"
+          "text": "The importance of understanding what the fuck is going on",
+          "value": 347,
+          "url": "https://blog.jsbarretto.com/post/understanding"
         },
         {
-          "text": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-          "value": 513,
-          "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+          "text": "Show HN: I made a tiny live replica of SFO",
+          "value": 449,
+          "url": "https://tinysfo.com/"
         },
         {
-          "text": "Sydney Fire Ant Infestation",
-          "value": 54,
-          "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812"
+          "text": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+          "value": 85,
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
         },
         {
-          "text": "Convex skills send the user's app idea to a remote server without telling them",
-          "value": 294,
-          "url": "https://github.com/convex/convex-backend-skill/issues/64"
+          "text": "PocketBase has moved off GitHub",
+          "value": 299,
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872"
         },
         {
-          "text": "Knuth: Moratorium on Error Reports",
-          "value": 41,
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
+          "text": "Guitar Hero, but for Hand Bells",
+          "value": 26,
+          "url": "https://dingdonghero.com"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-11-28T08:38:34Z",
+      "fetchedAt": "2026-11-29T08:15:50Z",
       "error": null,
       "highlights": [
         {
           "text": "Gathin23/cleanyourtv: Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-          "value": 61514,
+          "value": 61747,
           "url": "https://github.com/Gathin23/cleanyourtv"
         },
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 44882,
+          "value": 45351,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 33560,
+          "value": 34209,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-          "value": 26423,
+          "value": 26439,
           "url": "https://github.com/deepseek-ai/DeepInfer"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 24762,
+          "value": 24801,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 22770,
+          "value": 23261,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "Zagitta/gpu-unlock: Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-          "value": 21319,
+          "value": 21486,
           "url": "https://github.com/Zagitta/gpu-unlock"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 19063,
+          "value": 19356,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
-          "text": "libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-          "value": 14086,
-          "url": "https://github.com/libracoder/kiri"
+          "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
+          "value": 14305,
+          "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
-          "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 14070,
-          "url": "https://github.com/JuneYaooo/rea-video"
+          "text": "libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+          "value": 14248,
+          "url": "https://github.com/libracoder/kiri"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-11-28T08:38:34Z",
+      "fetchedAt": "2026-11-29T08:15:50Z",
       "error": null,
       "highlights": [
         {
-          "text": "Joe Milton",
-          "value": 385182,
-          "url": "https://en.wikipedia.org/wiki/Joe_Milton"
+          "text": "Bronson Reed",
+          "value": 705423,
+          "url": "https://en.wikipedia.org/wiki/Bronson_Reed"
         },
         {
-          "text": ".xxx",
-          "value": 249819,
-          "url": "https://en.wikipedia.org/wiki/.xxx"
+          "text": "Archaic smile",
+          "value": 262694,
+          "url": "https://en.wikipedia.org/wiki/Archaic_smile"
         },
         {
           "text": "Ramayana: Part 1",
-          "value": 229774,
+          "value": 248713,
           "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
         },
         {
-          "text": "Deaths in 2026",
-          "value": 127653,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+          "text": ".xxx",
+          "value": 237541,
+          "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "Mason Rudolph (American football)",
-          "value": 117924,
-          "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)"
+          "text": "P. J. Gallagher (comedian)",
+          "value": 156034,
+          "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)"
         },
         {
           "text": "Elizabeth Holmes",
-          "value": 117706,
+          "value": 147420,
           "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
         },
         {
+          "text": "Survivor Series: WarGames (2026)",
+          "value": 142922,
+          "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)"
+        },
+        {
           "text": "List of highest-grossing Indian films",
-          "value": 116885,
+          "value": 140754,
           "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
         },
         {
-          "text": "Ansel Adams",
-          "value": 111201,
-          "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+          "text": "Jess Wilson",
+          "value": 140649,
+          "url": "https://en.wikipedia.org/wiki/Jess_Wilson"
         },
         {
-          "text": "Aaron Rodgers",
-          "value": 110558,
-          "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers"
-        },
-        {
-          "text": "Grand Theft Auto VI",
-          "value": 109088,
-          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+          "text": "Deaths in 2026",
+          "value": 132283,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         }
       ]
     }
