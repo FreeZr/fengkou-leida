@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T08:15:50Z",
+  "generatedAt": "2026-11-30T09:22:35Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-11-29T08:15:49Z",
+      "fetchedAt": "2026-11-30T09:22:34Z",
       "error": null,
       "highlights": [
         {
-          "text": "Attention Kmart shoppers – music played over the store PA",
-          "value": 236,
-          "url": "https://www.attentionshoppers.net/"
+          "text": "Sudoku's Hidden Rule",
+          "value": 211,
+          "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
         },
         {
-          "text": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-          "value": 23,
-          "url": "https://arxiv.org/abs/2609.37693"
+          "text": "The state of Rust allocators in 2026: stabilised",
+          "value": 83,
+          "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
         },
         {
-          "text": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-          "value": 39,
-          "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
+          "text": "Claude and I found a dwarf planet candidate",
+          "value": 352,
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
         },
         {
-          "text": "People who refuse to let their gadgets die",
-          "value": 43,
-          "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/"
+          "text": "Post-quantum encryption adoption",
+          "value": 258,
+          "url": "https://radar.cloudflare.com/post-quantum"
         },
         {
-          "text": "Optimizing Rustc's next trait solver",
-          "value": 96,
-          "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
+          "text": "Self-hosted software development factory",
+          "value": 181,
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
         },
         {
-          "text": "The importance of understanding what the fuck is going on",
-          "value": 347,
-          "url": "https://blog.jsbarretto.com/post/understanding"
+          "text": "If you want failover to work well, use it often",
+          "value": 401,
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/"
         },
         {
-          "text": "Show HN: I made a tiny live replica of SFO",
-          "value": 449,
-          "url": "https://tinysfo.com/"
+          "text": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+          "value": 212,
+          "url": "https://health.clevelandclinic.org/ozempic-babies"
         },
         {
-          "text": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-          "value": 85,
-          "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
+          "text": "Cyanobacterium can adapt to simulated Martian conditions",
+          "value": 94,
+          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
         },
         {
-          "text": "PocketBase has moved off GitHub",
-          "value": 299,
-          "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+          "text": "So, how fast is numerical computation in Lean?",
+          "value": 13,
+          "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/"
         },
         {
-          "text": "Guitar Hero, but for Hand Bells",
-          "value": 26,
-          "url": "https://dingdonghero.com"
+          "text": "Nearly 2B credentials exposed in a publicly accessible database",
+          "value": 242,
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-11-29T08:15:50Z",
+      "fetchedAt": "2026-11-30T09:22:35Z",
       "error": null,
       "highlights": [
         {
           "text": "Gathin23/cleanyourtv: Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-          "value": 61747,
+          "value": 62022,
           "url": "https://github.com/Gathin23/cleanyourtv"
         },
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 45351,
+          "value": 45979,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 34209,
+          "value": 34866,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
-          "text": "deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-          "value": 26439,
-          "url": "https://github.com/deepseek-ai/DeepInfer"
-        },
-        {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 24801,
+          "value": 24853,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 23261,
+          "value": 23748,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "Zagitta/gpu-unlock: Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-          "value": 21486,
+          "value": 21595,
           "url": "https://github.com/Zagitta/gpu-unlock"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 19356,
+          "value": 19652,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 14305,
+          "value": 14837,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
+          "text": "Marvisak/VIctory: An attempt at running GTA VI on PC",
+          "value": 14489,
+          "url": "https://github.com/Marvisak/VIctory"
+        },
+        {
           "text": "libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-          "value": 14248,
+          "value": 14454,
           "url": "https://github.com/libracoder/kiri"
         }
       ]
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-11-29T08:15:50Z",
+      "fetchedAt": "2026-11-30T09:22:35Z",
       "error": null,
       "highlights": [
         {
-          "text": "Bronson Reed",
-          "value": 705423,
-          "url": "https://en.wikipedia.org/wiki/Bronson_Reed"
+          "text": "Mike Love",
+          "value": 428230,
+          "url": "https://en.wikipedia.org/wiki/Mike_Love"
         },
         {
-          "text": "Archaic smile",
-          "value": 262694,
-          "url": "https://en.wikipedia.org/wiki/Archaic_smile"
+          "text": "Survivor Series: WarGames (2026)",
+          "value": 385037,
+          "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)"
+        },
+        {
+          "text": "2026 Spanish general election",
+          "value": 275039,
+          "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
         },
         {
           "text": "Ramayana: Part 1",
-          "value": 248713,
+          "value": 268932,
           "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
         },
         {
           "text": ".xxx",
-          "value": 237541,
+          "value": 257864,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "P. J. Gallagher (comedian)",
-          "value": 156034,
-          "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)"
-        },
-        {
-          "text": "Elizabeth Holmes",
-          "value": 147420,
-          "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
-        },
-        {
-          "text": "Survivor Series: WarGames (2026)",
-          "value": 142922,
-          "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)"
+          "text": "The Beach Boys",
+          "value": 216312,
+          "url": "https://en.wikipedia.org/wiki/The_Beach_Boys"
         },
         {
           "text": "List of highest-grossing Indian films",
-          "value": 140754,
+          "value": 169919,
           "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
         },
         {
-          "text": "Jess Wilson",
-          "value": 140649,
-          "url": "https://en.wikipedia.org/wiki/Jess_Wilson"
+          "text": "Archaic smile",
+          "value": 169086,
+          "url": "https://en.wikipedia.org/wiki/Archaic_smile"
         },
         {
-          "text": "Deaths in 2026",
-          "value": 132283,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+          "text": "Elizabeth Holmes",
+          "value": 146000,
+          "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+        },
+        {
+          "text": "Al Jardine",
+          "value": 141007,
+          "url": "https://en.wikipedia.org/wiki/Al_Jardine"
         }
       ]
     }
