@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T09:22:35Z",
+  "generatedAt": "2026-11-30T10:48:59Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-11-30T09:22:34Z",
+      "fetchedAt": "2026-11-30T10:48:57Z",
       "error": null,
       "highlights": [
         {
           "text": "Sudoku's Hidden Rule",
-          "value": 211,
+          "value": 261,
           "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
         },
         {
+          "text": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+          "value": 118,
+          "url": "https://news.ycombinator.com/item?id=50697631"
+        },
+        {
           "text": "The state of Rust allocators in 2026: stabilised",
-          "value": 83,
+          "value": 110,
           "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
         },
         {
-          "text": "Claude and I found a dwarf planet candidate",
-          "value": 352,
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
-        },
-        {
           "text": "Post-quantum encryption adoption",
-          "value": 258,
+          "value": 293,
           "url": "https://radar.cloudflare.com/post-quantum"
         },
         {
-          "text": "Self-hosted software development factory",
-          "value": 181,
-          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+          "text": "Claude and I found a dwarf planet candidate",
+          "value": 383,
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
         },
         {
           "text": "If you want failover to work well, use it often",
-          "value": 401,
+          "value": 425,
           "url": "https://bencane.com/posts/2026-11-25-failover-often/"
         },
         {
-          "text": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-          "value": 212,
-          "url": "https://health.clevelandclinic.org/ozempic-babies"
-        },
-        {
-          "text": "Cyanobacterium can adapt to simulated Martian conditions",
-          "value": 94,
-          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
+          "text": "Self-hosted software development factory",
+          "value": 196,
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
         },
         {
           "text": "So, how fast is numerical computation in Lean?",
-          "value": 13,
+          "value": 28,
           "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/"
         },
         {
-          "text": "Nearly 2B credentials exposed in a publicly accessible database",
-          "value": 242,
-          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
+          "text": "Emulator for Symbolics XL-1200 Lisp machine",
+          "value": 46,
+          "url": "https://unya.github.io/xl1200-emu/"
+        },
+        {
+          "text": "Cyanobacterium can adapt to simulated Martian conditions",
+          "value": 106,
+          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-11-30T09:22:35Z",
+      "fetchedAt": "2026-11-30T10:48:58Z",
       "error": null,
       "highlights": [
         {
           "text": "Gathin23/cleanyourtv: Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-          "value": 62022,
+          "value": 62034,
           "url": "https://github.com/Gathin23/cleanyourtv"
         },
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 45979,
+          "value": 46025,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 34866,
+          "value": 34903,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 24853,
+          "value": 24858,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 23748,
+          "value": 23783,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "Zagitta/gpu-unlock: Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-          "value": 21595,
+          "value": 21599,
           "url": "https://github.com/Zagitta/gpu-unlock"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 19652,
+          "value": 19691,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 14837,
+          "value": 14873,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
           "text": "Marvisak/VIctory: An attempt at running GTA VI on PC",
-          "value": 14489,
+          "value": 14502,
           "url": "https://github.com/Marvisak/VIctory"
         },
         {
           "text": "libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-          "value": 14454,
+          "value": 14478,
           "url": "https://github.com/libracoder/kiri"
         }
       ]
@@ -124,7 +124,7 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-11-30T09:22:35Z",
+      "fetchedAt": "2026-11-30T10:48:59Z",
       "error": null,
       "highlights": [
         {
