@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T10:48:59Z",
+  "generatedAt": "2026-12-01T16:57:33Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-11-30T10:48:57Z",
+      "fetchedAt": "2026-12-01T16:57:31Z",
       "error": null,
       "highlights": [
         {
-          "text": "Sudoku's Hidden Rule",
-          "value": 261,
-          "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
+          "text": "Advent of Code 2026",
+          "value": 483,
+          "url": "https://adventofcode.com/2026"
         },
         {
-          "text": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-          "value": 118,
-          "url": "https://news.ycombinator.com/item?id=50697631"
+          "text": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+          "value": 239,
+          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
         },
         {
-          "text": "The state of Rust allocators in 2026: stabilised",
-          "value": 110,
-          "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
+          "text": "Micromorts – visualizing your chances of dying doing everyday activities",
+          "value": 125,
+          "url": "https://hugo0.com/micromorts"
         },
         {
-          "text": "Post-quantum encryption adoption",
-          "value": 293,
-          "url": "https://radar.cloudflare.com/post-quantum"
+          "text": "Cryptopocalypse",
+          "value": 72,
+          "url": "https://www.argmin.net/p/cryptopocalypse"
         },
         {
-          "text": "Claude and I found a dwarf planet candidate",
-          "value": 383,
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+          "text": "Goals don't work. Rely on your values",
+          "value": 233,
+          "url": "https://adam.ci/train/goals-do-not-work/"
         },
         {
-          "text": "If you want failover to work well, use it often",
-          "value": 425,
-          "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+          "text": "Show HN: A GUI for polishing the text your coding agent writes",
+          "value": 139,
+          "url": "https://draftmux.raine.dev/"
         },
         {
-          "text": "Self-hosted software development factory",
-          "value": 196,
-          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+          "text": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+          "value": 70,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/"
         },
         {
-          "text": "So, how fast is numerical computation in Lean?",
-          "value": 28,
-          "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/"
+          "text": "Bob's Company",
+          "value": 399,
+          "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
         },
         {
-          "text": "Emulator for Symbolics XL-1200 Lisp machine",
-          "value": 46,
-          "url": "https://unya.github.io/xl1200-emu/"
+          "text": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "value": 762,
+          "url": "https://cirg.org/statements/1/"
         },
         {
-          "text": "Cyanobacterium can adapt to simulated Martian conditions",
-          "value": 106,
-          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
+          "text": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+          "value": 612,
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-11-30T10:48:58Z",
+      "fetchedAt": "2026-12-01T16:57:32Z",
       "error": null,
       "highlights": [
         {
-          "text": "Gathin23/cleanyourtv: Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-          "value": 62034,
-          "url": "https://github.com/Gathin23/cleanyourtv"
-        },
-        {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 46025,
+          "value": 46821,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 34903,
+          "value": 36060,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 24858,
+          "value": 24976,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 23783,
+          "value": 24722,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "Zagitta/gpu-unlock: Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-          "value": 21599,
+          "value": 21708,
           "url": "https://github.com/Zagitta/gpu-unlock"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 19691,
+          "value": 20286,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 14873,
+          "value": 15327,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
+          "text": "libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+          "value": 15020,
+          "url": "https://github.com/libracoder/kiri"
+        },
+        {
           "text": "Marvisak/VIctory: An attempt at running GTA VI on PC",
-          "value": 14502,
+          "value": 14666,
           "url": "https://github.com/Marvisak/VIctory"
         },
         {
-          "text": "libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-          "value": 14478,
-          "url": "https://github.com/libracoder/kiri"
+          "text": "pengchujin/aerial-tv: 给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
+          "value": 13788,
+          "url": "https://github.com/pengchujin/aerial-tv"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-11-30T10:48:59Z",
+      "fetchedAt": "2026-12-01T16:57:33Z",
       "error": null,
       "highlights": [
         {
-          "text": "Mike Love",
-          "value": 428230,
-          "url": "https://en.wikipedia.org/wiki/Mike_Love"
-        },
-        {
-          "text": "Survivor Series: WarGames (2026)",
-          "value": 385037,
-          "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)"
-        },
-        {
           "text": "2026 Spanish general election",
-          "value": 275039,
+          "value": 320967,
           "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
         },
         {
-          "text": "Ramayana: Part 1",
-          "value": 268932,
-          "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
-        },
-        {
           "text": ".xxx",
-          "value": 257864,
+          "value": 263700,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "The Beach Boys",
-          "value": 216312,
-          "url": "https://en.wikipedia.org/wiki/The_Beach_Boys"
+          "text": "Ramayana: Part 1",
+          "value": 235094,
+          "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
+        },
+        {
+          "text": "Mike Love",
+          "value": 169706,
+          "url": "https://en.wikipedia.org/wiki/Mike_Love"
         },
         {
           "text": "List of highest-grossing Indian films",
-          "value": 169919,
+          "value": 159702,
           "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
         },
         {
-          "text": "Archaic smile",
-          "value": 169086,
-          "url": "https://en.wikipedia.org/wiki/Archaic_smile"
+          "text": "Deaths in 2026",
+          "value": 134064,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "Elizabeth Holmes",
-          "value": 146000,
-          "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+          "text": "Star Wars: Starfighter",
+          "value": 118726,
+          "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter"
         },
         {
-          "text": "Al Jardine",
-          "value": 141007,
-          "url": "https://en.wikipedia.org/wiki/Al_Jardine"
+          "text": "2011 Jupiter incident",
+          "value": 115738,
+          "url": "https://en.wikipedia.org/wiki/2011_Jupiter_incident"
+        },
+        {
+          "text": "Vox (political party)",
+          "value": 113008,
+          "url": "https://en.wikipedia.org/wiki/Vox_(political_party)"
+        },
+        {
+          "text": "Alberto Núñez Feijóo",
+          "value": 109057,
+          "url": "https://en.wikipedia.org/wiki/Alberto_Núñez_Feijóo"
         }
       ]
     }
