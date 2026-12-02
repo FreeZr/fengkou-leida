@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T16:57:33Z",
+  "generatedAt": "2026-12-02T22:20:25Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-01T16:57:31Z",
+      "fetchedAt": "2026-12-02T22:20:23Z",
       "error": null,
       "highlights": [
         {
-          "text": "Advent of Code 2026",
-          "value": 483,
-          "url": "https://adventofcode.com/2026"
+          "text": "NSA advises immediate transition to post-quantum cryptography",
+          "value": 1350,
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
         },
         {
-          "text": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-          "value": 239,
-          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
+          "text": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "value": 136,
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
         },
         {
-          "text": "Micromorts – visualizing your chances of dying doing everyday activities",
-          "value": 125,
-          "url": "https://hugo0.com/micromorts"
+          "text": "What to Make of the NSA Advisory",
+          "value": 320,
+          "url": "https://words.filippo.io/nsa-advisory/"
         },
         {
-          "text": "Cryptopocalypse",
-          "value": 72,
-          "url": "https://www.argmin.net/p/cryptopocalypse"
+          "text": "The end of freelance web development",
+          "value": 235,
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
         },
         {
-          "text": "Goals don't work. Rely on your values",
-          "value": 233,
-          "url": "https://adam.ci/train/goals-do-not-work/"
+          "text": "Anthropic and OpenAI should release their secret internal models",
+          "value": 287,
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
         },
         {
-          "text": "Show HN: A GUI for polishing the text your coding agent writes",
-          "value": 139,
-          "url": "https://draftmux.raine.dev/"
+          "text": "OpenSSH Post-Quantum Cryptography",
+          "value": 84,
+          "url": "https://www.openssh.org/pq.html"
         },
         {
-          "text": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-          "value": 70,
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/"
+          "text": "Amber Eye: a Slay the Spire engine approaching top-level play",
+          "value": 129,
+          "url": "https://8e9f.github.io/amber_eye/"
         },
         {
-          "text": "Bob's Company",
-          "value": 399,
-          "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
+          "text": "Zig gets improved float parser/formatter",
+          "value": 123,
+          "url": "https://codeberg.org/ziglang/zig/pulls/37793"
         },
         {
-          "text": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-          "value": 762,
-          "url": "https://cirg.org/statements/1/"
+          "text": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+          "value": 38,
+          "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/"
         },
         {
-          "text": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-          "value": 612,
-          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
+          "text": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+          "value": 207,
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-01T16:57:32Z",
+      "fetchedAt": "2026-12-02T22:20:24Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 46821,
+          "value": 47421,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 36060,
+          "value": 36926,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
-          "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 24976,
-          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
-        },
-        {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 24722,
+          "value": 25254,
           "url": "https://github.com/heydamir/unslop"
         },
         {
-          "text": "Zagitta/gpu-unlock: Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-          "value": 21708,
-          "url": "https://github.com/Zagitta/gpu-unlock"
+          "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
+          "value": 25037,
+          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 20286,
+          "value": 20706,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 15327,
+          "value": 15682,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
           "text": "libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-          "value": 15020,
+          "value": 15519,
           "url": "https://github.com/libracoder/kiri"
         },
         {
-          "text": "Marvisak/VIctory: An attempt at running GTA VI on PC",
-          "value": 14666,
-          "url": "https://github.com/Marvisak/VIctory"
+          "text": "janestreet/agent_skills: Agent skills",
+          "value": 14107,
+          "url": "https://github.com/janestreet/agent_skills"
         },
         {
           "text": "pengchujin/aerial-tv: 给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-          "value": 13788,
+          "value": 13877,
           "url": "https://github.com/pengchujin/aerial-tv"
+        },
+        {
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 13080,
+          "url": "https://github.com/erkamyaman/rust-anything"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-01T16:57:33Z",
+      "fetchedAt": "2026-12-02T22:20:25Z",
       "error": null,
       "highlights": [
         {
-          "text": "2026 Spanish general election",
-          "value": 320967,
-          "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+          "text": "Michael Caine",
+          "value": 2148566,
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine"
+        },
+        {
+          "text": "Michael Caine filmography",
+          "value": 501481,
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography"
+        },
+        {
+          "text": "Haloti Ngata",
+          "value": 454711,
+          "url": "https://en.wikipedia.org/wiki/Haloti_Ngata"
+        },
+        {
+          "text": "Warren Buffett",
+          "value": 339423,
+          "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+        },
+        {
+          "text": "Shakira Baksh",
+          "value": 338026,
+          "url": "https://en.wikipedia.org/wiki/Shakira_Baksh"
+        },
+        {
+          "text": "Shakira Caine",
+          "value": 225760,
+          "url": "https://en.wikipedia.org/wiki/Shakira_Caine"
+        },
+        {
+          "text": "Patricia Haines",
+          "value": 217496,
+          "url": "https://en.wikipedia.org/wiki/Patricia_Haines"
         },
         {
           "text": ".xxx",
-          "value": 263700,
+          "value": 199770,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "Ramayana: Part 1",
-          "value": 235094,
-          "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
-        },
-        {
-          "text": "Mike Love",
-          "value": 169706,
-          "url": "https://en.wikipedia.org/wiki/Mike_Love"
-        },
-        {
-          "text": "List of highest-grossing Indian films",
-          "value": 159702,
-          "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
-        },
-        {
           "text": "Deaths in 2026",
-          "value": 134064,
+          "value": 171135,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "Star Wars: Starfighter",
-          "value": 118726,
-          "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter"
-        },
-        {
-          "text": "2011 Jupiter incident",
-          "value": 115738,
-          "url": "https://en.wikipedia.org/wiki/2011_Jupiter_incident"
-        },
-        {
-          "text": "Vox (political party)",
-          "value": 113008,
-          "url": "https://en.wikipedia.org/wiki/Vox_(political_party)"
-        },
-        {
-          "text": "Alberto Núñez Feijóo",
-          "value": 109057,
-          "url": "https://en.wikipedia.org/wiki/Alberto_Núñez_Feijóo"
+          "text": "Ramayana: Part 1",
+          "value": 144070,
+          "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
         }
       ]
     }
