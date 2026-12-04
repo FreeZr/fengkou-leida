@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:20:25Z",
+  "generatedAt": "2026-12-04T01:40:49Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-02T22:20:23Z",
+      "fetchedAt": "2026-12-04T01:40:46Z",
       "error": null,
       "highlights": [
         {
-          "text": "NSA advises immediate transition to post-quantum cryptography",
-          "value": 1350,
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          "text": "NixOS 26.11",
+          "value": 373,
+          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
         },
         {
-          "text": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "value": 136,
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+          "text": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "value": 180,
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
         },
         {
-          "text": "What to Make of the NSA Advisory",
-          "value": 320,
-          "url": "https://words.filippo.io/nsa-advisory/"
+          "text": "How Far Behind Are Open-Weight Models?",
+          "value": 509,
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
         },
         {
-          "text": "The end of freelance web development",
-          "value": 235,
-          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
+          "text": "Rex is now available to everyone",
+          "value": 628,
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
         },
         {
-          "text": "Anthropic and OpenAI should release their secret internal models",
-          "value": 287,
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+          "text": "Post-quantum key exchange in Tailscale v1.106",
+          "value": 301,
+          "url": "https://tailscale.com/blog/pqc-key-exchange"
         },
         {
-          "text": "OpenSSH Post-Quantum Cryptography",
-          "value": 84,
-          "url": "https://www.openssh.org/pq.html"
+          "text": "macOS 27.3: New \"Accessibility\" Permission Warning",
+          "value": 213,
+          "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
         },
         {
-          "text": "Amber Eye: a Slay the Spire engine approaching top-level play",
-          "value": 129,
-          "url": "https://8e9f.github.io/amber_eye/"
+          "text": "Cloudflare will be fully post-quantum in 2027",
+          "value": 757,
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
         },
         {
-          "text": "Zig gets improved float parser/formatter",
-          "value": 123,
-          "url": "https://codeberg.org/ziglang/zig/pulls/37793"
+          "text": "Laravel for COBOL",
+          "value": 377,
+          "url": "https://github.com/pihedy/laravel-cobol"
         },
         {
-          "text": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-          "value": 38,
-          "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/"
+          "text": "Prelude 9B open European model",
+          "value": 808,
+          "url": "https://openeurollm.eu/blog/prelude-announcement"
         },
         {
-          "text": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-          "value": 207,
-          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+          "text": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "value": 405,
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-02T22:20:24Z",
+      "fetchedAt": "2026-12-04T01:40:48Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 47421,
+          "value": 48102,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 36926,
+          "value": 37609,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 25254,
+          "value": 25804,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25037,
+          "value": 25101,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 20706,
+          "value": 21029,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 15682,
+          "value": 15992,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
-          "text": "libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-          "value": 15519,
+          "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+          "value": 15841,
           "url": "https://github.com/libracoder/kiri"
         },
         {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 14107,
+          "value": 15301,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
-          "text": "pengchujin/aerial-tv: 给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-          "value": 13877,
-          "url": "https://github.com/pengchujin/aerial-tv"
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 13490,
+          "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 13080,
-          "url": "https://github.com/erkamyaman/rust-anything"
+          "text": "Minireel/HGhub: Plug-in media player",
+          "value": 12875,
+          "url": "https://github.com/Minireel/HGhub"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-02T22:20:25Z",
+      "fetchedAt": "2026-12-04T01:40:49Z",
       "error": null,
       "highlights": [
         {
-          "text": "Michael Caine",
-          "value": 2148566,
-          "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-        },
-        {
-          "text": "Michael Caine filmography",
-          "value": 501481,
-          "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography"
-        },
-        {
-          "text": "Haloti Ngata",
-          "value": 454711,
-          "url": "https://en.wikipedia.org/wiki/Haloti_Ngata"
-        },
-        {
           "text": "Warren Buffett",
-          "value": 339423,
+          "value": 1903088,
           "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
         },
         {
-          "text": "Shakira Baksh",
-          "value": 338026,
-          "url": "https://en.wikipedia.org/wiki/Shakira_Baksh"
+          "text": "Michael Caine",
+          "value": 1542466,
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine"
         },
         {
           "text": "Shakira Caine",
-          "value": 225760,
+          "value": 565097,
           "url": "https://en.wikipedia.org/wiki/Shakira_Caine"
         },
         {
-          "text": "Patricia Haines",
-          "value": 217496,
-          "url": "https://en.wikipedia.org/wiki/Patricia_Haines"
+          "text": "Michael Caine filmography",
+          "value": 301516,
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography"
         },
         {
           "text": ".xxx",
-          "value": 199770,
+          "value": 254564,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "Deaths in 2026",
-          "value": 171135,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+          "text": "Susan Buffett",
+          "value": 244405,
+          "url": "https://en.wikipedia.org/wiki/Susan_Buffett"
         },
         {
-          "text": "Ramayana: Part 1",
-          "value": 144070,
-          "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
+          "text": "Patricia Haines",
+          "value": 228938,
+          "url": "https://en.wikipedia.org/wiki/Patricia_Haines"
+        },
+        {
+          "text": "Howard Graham Buffett",
+          "value": 198497,
+          "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett"
+        },
+        {
+          "text": "Berkshire Hathaway",
+          "value": 184857,
+          "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+        },
+        {
+          "text": "Deaths in 2026",
+          "value": 170921,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         }
       ]
     }
