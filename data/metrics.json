@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T01:40:49Z",
+  "generatedAt": "2026-12-05T08:43:40Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-04T01:40:46Z",
+      "fetchedAt": "2026-12-05T08:43:38Z",
       "error": null,
       "highlights": [
         {
-          "text": "NixOS 26.11",
-          "value": 373,
-          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+          "text": "My OpenAI Dot made a discovery without me asking",
+          "value": 531,
+          "url": "https://echo.ls/dots-cwc/"
         },
         {
-          "text": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "text": "BetterSPICE is a free, open-source SPICE circuit simulator",
+          "value": 82,
+          "url": "https://bspicesim.com/"
+        },
+        {
+          "text": "Google Play Integrity locks out alternative operating systems",
+          "value": 37,
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+        },
+        {
+          "text": "What broke when I enabled PQC for Git and SSH",
+          "value": 82,
+          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+        },
+        {
+          "text": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "value": 877,
+          "url": "https://an.dywa.ng/ecc.html"
+        },
+        {
+          "text": "NSA, NIST, and post-quantum cryptography",
+          "value": 20,
+          "url": "https://blog.cr.yp.to/20220805-nsa.html"
+        },
+        {
+          "text": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "value": 88,
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        },
+        {
+          "text": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "value": 180,
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
         },
         {
-          "text": "How Far Behind Are Open-Weight Models?",
-          "value": 509,
-          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+          "text": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "value": 184,
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
         },
         {
-          "text": "Rex is now available to everyone",
-          "value": 628,
-          "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
-        },
-        {
-          "text": "Post-quantum key exchange in Tailscale v1.106",
-          "value": 301,
-          "url": "https://tailscale.com/blog/pqc-key-exchange"
-        },
-        {
-          "text": "macOS 27.3: New \"Accessibility\" Permission Warning",
-          "value": 213,
-          "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
-        },
-        {
-          "text": "Cloudflare will be fully post-quantum in 2027",
-          "value": 757,
-          "url": "https://blog.cloudflare.com/project-quantum-leap/"
-        },
-        {
-          "text": "Laravel for COBOL",
-          "value": 377,
-          "url": "https://github.com/pihedy/laravel-cobol"
-        },
-        {
-          "text": "Prelude 9B open European model",
-          "value": 808,
-          "url": "https://openeurollm.eu/blog/prelude-announcement"
-        },
-        {
-          "text": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-          "value": 405,
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+          "text": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+          "value": 240,
+          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-04T01:40:48Z",
+      "fetchedAt": "2026-12-05T08:43:39Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 48102,
+          "value": 48815,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 37609,
+          "value": 38454,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 25804,
+          "value": 26291,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25101,
+          "value": 25156,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 21029,
+          "value": 21352,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 15992,
+          "value": 16308,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
-          "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
-          "value": 15841,
-          "url": "https://github.com/libracoder/kiri"
-        },
-        {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 15301,
+          "value": 16229,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
+          "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+          "value": 16070,
+          "url": "https://github.com/libracoder/kiri"
+        },
+        {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 13490,
+          "value": 14148,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "Minireel/HGhub: Plug-in media player",
-          "value": 12875,
+          "value": 13254,
           "url": "https://github.com/Minireel/HGhub"
         }
       ]
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-04T01:40:49Z",
+      "fetchedAt": "2026-12-05T08:43:40Z",
       "error": null,
       "highlights": [
         {
           "text": "Warren Buffett",
-          "value": 1903088,
+          "value": 208979,
           "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
         },
         {
           "text": "Michael Caine",
-          "value": 1542466,
+          "value": 208019,
           "url": "https://en.wikipedia.org/wiki/Michael_Caine"
         },
         {
-          "text": "Shakira Caine",
-          "value": 565097,
-          "url": "https://en.wikipedia.org/wiki/Shakira_Caine"
+          "text": "Jensen Huang",
+          "value": 175820,
+          "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
         },
         {
-          "text": "Michael Caine filmography",
-          "value": 301516,
-          "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography"
-        },
-        {
-          "text": ".xxx",
-          "value": 254564,
-          "url": "https://en.wikipedia.org/wiki/.xxx"
-        },
-        {
-          "text": "Susan Buffett",
-          "value": 244405,
-          "url": "https://en.wikipedia.org/wiki/Susan_Buffett"
-        },
-        {
-          "text": "Patricia Haines",
-          "value": 228938,
-          "url": "https://en.wikipedia.org/wiki/Patricia_Haines"
-        },
-        {
-          "text": "Howard Graham Buffett",
-          "value": 198497,
-          "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett"
-        },
-        {
-          "text": "Berkshire Hathaway",
-          "value": 184857,
-          "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+          "text": "Maatrubhumi: May War Rest in Peace",
+          "value": 162602,
+          "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
         },
         {
           "text": "Deaths in 2026",
-          "value": 170921,
+          "value": 137562,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+        },
+        {
+          "text": "Ramayana (2026 film)",
+          "value": 107289,
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+        },
+        {
+          "text": "John Kennedy (Louisiana politician)",
+          "value": 106377,
+          "url": "https://en.wikipedia.org/wiki/John_Kennedy_(Louisiana_politician)"
+        },
+        {
+          "text": ".xxx",
+          "value": 100281,
+          "url": "https://en.wikipedia.org/wiki/.xxx"
+        },
+        {
+          "text": "Chi McBride",
+          "value": 95361,
+          "url": "https://en.wikipedia.org/wiki/Chi_McBride"
+        },
+        {
+          "text": "List of highest-grossing Indian films",
+          "value": 93821,
+          "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
         }
       ]
     }
