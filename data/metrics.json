@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T08:43:40Z",
+  "generatedAt": "2026-12-06T08:29:43Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-05T08:43:38Z",
+      "fetchedAt": "2026-12-06T08:29:41Z",
       "error": null,
       "highlights": [
         {
-          "text": "My OpenAI Dot made a discovery without me asking",
-          "value": 531,
-          "url": "https://echo.ls/dots-cwc/"
+          "text": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "value": 91,
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
         },
         {
-          "text": "BetterSPICE is a free, open-source SPICE circuit simulator",
-          "value": 82,
-          "url": "https://bspicesim.com/"
+          "text": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "value": 181,
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
         },
         {
-          "text": "Google Play Integrity locks out alternative operating systems",
-          "value": 37,
-          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+          "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "value": 1081,
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
         },
         {
-          "text": "What broke when I enabled PQC for Git and SSH",
-          "value": 82,
-          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+          "text": "Minisign 2 Is Here",
+          "value": 27,
+          "url": "https://00f.net/2026/12/04/minisign2/"
         },
         {
-          "text": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "value": 877,
-          "url": "https://an.dywa.ng/ecc.html"
+          "text": "The bitter lesson for agent memory",
+          "value": 287,
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
         },
         {
-          "text": "NSA, NIST, and post-quantum cryptography",
-          "value": 20,
-          "url": "https://blog.cr.yp.to/20220805-nsa.html"
+          "text": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "value": 130,
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
         },
         {
-          "text": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-          "value": 88,
-          "url": "https://andonlabs.com/evals/mmm-bench"
+          "text": "I gave Claude a $100 drone and some instructions",
+          "value": 171,
+          "url": "https://oleksgorpynich.com/blog/claude-drone"
         },
         {
-          "text": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-          "value": 180,
-          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+          "text": "Open Music Theory",
+          "value": 140,
+          "url": "https://viva.pressbooks.pub/openmusictheory/"
         },
         {
-          "text": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "value": 184,
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+          "text": "OpenBridge, a modern standard for industrial UIs",
+          "value": 287,
+          "url": "https://www.openbridge.no"
         },
         {
-          "text": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-          "value": 240,
-          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+          "text": "Two-Photon Mesoscope",
+          "value": 52,
+          "url": "https://github.com/benkrasnow/Two_photon_mesoscope"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-05T08:43:39Z",
+      "fetchedAt": "2026-12-06T08:29:42Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 48815,
+          "value": 49311,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 38454,
+          "value": 39177,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 26291,
+          "value": 26650,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25156,
+          "value": 25196,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 21352,
+          "value": 21728,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
-          "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 16308,
-          "url": "https://github.com/JuneYaooo/rea-video"
-        },
-        {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 16229,
+          "value": 16871,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
+          "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
+          "value": 16535,
+          "url": "https://github.com/JuneYaooo/rea-video"
+        },
+        {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
-          "value": 16070,
+          "value": 16299,
           "url": "https://github.com/libracoder/kiri"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 14148,
+          "value": 14483,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "Minireel/HGhub: Plug-in media player",
-          "value": 13254,
+          "value": 13334,
           "url": "https://github.com/Minireel/HGhub"
         }
       ]
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-05T08:43:40Z",
+      "fetchedAt": "2026-12-06T08:29:42Z",
       "error": null,
       "highlights": [
         {
-          "text": "Warren Buffett",
-          "value": 208979,
-          "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
-        },
-        {
-          "text": "Michael Caine",
-          "value": 208019,
-          "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-        },
-        {
-          "text": "Jensen Huang",
-          "value": 175820,
-          "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+          "text": "Nidal Hasan",
+          "value": 525694,
+          "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
         },
         {
           "text": "Maatrubhumi: May War Rest in Peace",
-          "value": 162602,
+          "value": 218221,
           "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
         },
         {
-          "text": "Deaths in 2026",
-          "value": 137562,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+          "text": "Eetha",
+          "value": 156287,
+          "url": "https://en.wikipedia.org/wiki/Eetha"
+        },
+        {
+          "text": "Michael Caine",
+          "value": 153230,
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine"
         },
         {
           "text": "Ramayana (2026 film)",
-          "value": 107289,
+          "value": 145213,
           "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
         },
         {
-          "text": "John Kennedy (Louisiana politician)",
-          "value": 106377,
-          "url": "https://en.wikipedia.org/wiki/John_Kennedy_(Louisiana_politician)"
+          "text": "Deaths in 2026",
+          "value": 137221,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": ".xxx",
-          "value": 100281,
-          "url": "https://en.wikipedia.org/wiki/.xxx"
+          "text": "Warren Buffett",
+          "value": 134235,
+          "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
         },
         {
-          "text": "Chi McBride",
-          "value": 95361,
-          "url": "https://en.wikipedia.org/wiki/Chi_McBride"
+          "text": "2009 Fort Hood shooting",
+          "value": 122878,
+          "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
         },
         {
-          "text": "List of highest-grossing Indian films",
-          "value": 93821,
-          "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+          "text": "Scene (2026 film)",
+          "value": 119743,
+          "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+        },
+        {
+          "text": "Mike Waltz",
+          "value": 115128,
+          "url": "https://en.wikipedia.org/wiki/Mike_Waltz"
         }
       ]
     }
