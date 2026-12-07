@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:29:43Z",
+  "generatedAt": "2026-12-07T09:21:51Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-06T08:29:41Z",
+      "fetchedAt": "2026-12-07T09:21:50Z",
       "error": null,
       "highlights": [
         {
-          "text": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-          "value": 91,
-          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+          "text": "Hardware design rules you should never break",
+          "value": 199,
+          "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
         },
         {
-          "text": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "value": 181,
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+          "text": "Making open-source models reliable research assistants for mathematicians",
+          "value": 905,
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
         },
         {
-          "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "value": 1081,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          "text": "Anonymous Lean proof of resolution of singularities",
+          "value": 389,
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
         },
         {
-          "text": "Minisign 2 Is Here",
-          "value": 27,
-          "url": "https://00f.net/2026/12/04/minisign2/"
+          "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+          "value": 137,
+          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
         },
         {
-          "text": "The bitter lesson for agent memory",
-          "value": 287,
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+          "text": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+          "value": 449,
+          "url": "https://chetaslua.github.io/pelican-ride/"
         },
         {
-          "text": "Gaia unveils two-billion-star map of our galaxy and beyond",
-          "value": 130,
-          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+          "text": "Visited Links Are Purple",
+          "value": 77,
+          "url": "https://dbushell.com/2026/11/16/visited-links/"
         },
         {
-          "text": "I gave Claude a $100 drone and some instructions",
-          "value": 171,
-          "url": "https://oleksgorpynich.com/blog/claude-drone"
+          "text": "FreeCAD 26.3 released, moving to three releases a year",
+          "value": 102,
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
         },
         {
-          "text": "Open Music Theory",
-          "value": 140,
-          "url": "https://viva.pressbooks.pub/openmusictheory/"
+          "text": "NSA weighing restrictions on AI-powered cryptography work",
+          "value": 312,
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
         },
         {
-          "text": "OpenBridge, a modern standard for industrial UIs",
-          "value": 287,
-          "url": "https://www.openbridge.no"
+          "text": "Chess Openings",
+          "value": 19,
+          "url": "https://chess-visualization.joshuadam.com/"
         },
         {
-          "text": "Two-Photon Mesoscope",
-          "value": 52,
-          "url": "https://github.com/benkrasnow/Two_photon_mesoscope"
+          "text": "Cracking the cryptogram in a Zürich law firm's window",
+          "value": 528,
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-06T08:29:42Z",
+      "fetchedAt": "2026-12-07T09:21:50Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 49311,
+          "value": 49774,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 39177,
+          "value": 39877,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 26650,
+          "value": 27111,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25196,
+          "value": 25250,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 21728,
+          "value": 22039,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 16871,
+          "value": 17407,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 16535,
+          "value": 16865,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
-          "value": 16299,
+          "value": 16527,
           "url": "https://github.com/libracoder/kiri"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 14483,
+          "value": 14797,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "Minireel/HGhub: Plug-in media player",
-          "value": 13334,
+          "value": 13409,
           "url": "https://github.com/Minireel/HGhub"
         }
       ]
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-06T08:29:42Z",
+      "fetchedAt": "2026-12-07T09:21:51Z",
       "error": null,
       "highlights": [
         {
           "text": "Nidal Hasan",
-          "value": 525694,
+          "value": 454166,
           "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
         },
         {
+          "text": "Marlyne Barrett",
+          "value": 283626,
+          "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett"
+        },
+        {
           "text": "Maatrubhumi: May War Rest in Peace",
-          "value": 218221,
+          "value": 175025,
           "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
         },
         {
           "text": "Eetha",
-          "value": 156287,
+          "value": 166816,
           "url": "https://en.wikipedia.org/wiki/Eetha"
         },
         {
-          "text": "Michael Caine",
-          "value": 153230,
-          "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-        },
-        {
           "text": "Ramayana (2026 film)",
-          "value": 145213,
+          "value": 155816,
           "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
         },
         {
           "text": "Deaths in 2026",
-          "value": 137221,
+          "value": 139218,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "Warren Buffett",
-          "value": 134235,
-          "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+          "text": "Amanda Seyfried",
+          "value": 128153,
+          "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried"
         },
         {
           "text": "2009 Fort Hood shooting",
-          "value": 122878,
+          "value": 122359,
           "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
         },
         {
-          "text": "Scene (2026 film)",
-          "value": 119743,
-          "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+          "text": "Michael Caine",
+          "value": 108787,
+          "url": "https://en.wikipedia.org/wiki/Michael_Caine"
         },
         {
-          "text": "Mike Waltz",
-          "value": 115128,
-          "url": "https://en.wikipedia.org/wiki/Mike_Waltz"
+          "text": "Scene (2026 film)",
+          "value": 108142,
+          "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
         }
       ]
     }
