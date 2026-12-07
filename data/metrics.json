@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:21:51Z",
+  "generatedAt": "2026-12-07T10:46:30Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-07T09:21:50Z",
+      "fetchedAt": "2026-12-07T10:46:28Z",
       "error": null,
       "highlights": [
         {
           "text": "Hardware design rules you should never break",
-          "value": 199,
+          "value": 270,
           "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
         },
         {
           "text": "Making open-source models reliable research assistants for mathematicians",
-          "value": 905,
+          "value": 920,
           "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
         },
         {
-          "text": "Anonymous Lean proof of resolution of singularities",
-          "value": 389,
-          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+          "text": "FreeCAD 26.3 released, moving to three releases a year",
+          "value": 152,
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+        },
+        {
+          "text": "Visited Links Are Purple",
+          "value": 113,
+          "url": "https://dbushell.com/2026/11/16/visited-links/"
+        },
+        {
+          "text": "Chess Openings",
+          "value": 63,
+          "url": "https://chess-visualization.joshuadam.com/"
         },
         {
           "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-          "value": 137,
+          "value": 159,
           "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
         },
         {
           "text": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "value": 449,
+          "value": 496,
           "url": "https://chetaslua.github.io/pelican-ride/"
         },
         {
-          "text": "Visited Links Are Purple",
-          "value": 77,
-          "url": "https://dbushell.com/2026/11/16/visited-links/"
-        },
-        {
-          "text": "FreeCAD 26.3 released, moving to three releases a year",
-          "value": 102,
-          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
-        },
-        {
           "text": "NSA weighing restrictions on AI-powered cryptography work",
-          "value": 312,
+          "value": 333,
           "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
         },
         {
-          "text": "Chess Openings",
-          "value": 19,
-          "url": "https://chess-visualization.joshuadam.com/"
+          "text": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+          "value": 17,
+          "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
         },
         {
-          "text": "Cracking the cryptogram in a Zürich law firm's window",
-          "value": 528,
-          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
+          "text": "Anonymous Lean proof of resolution of singularities",
+          "value": 409,
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-07T09:21:50Z",
+      "fetchedAt": "2026-12-07T10:46:30Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 49774,
+          "value": 49802,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 39877,
+          "value": 39913,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 27111,
+          "value": 27133,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25250,
+          "value": 25257,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 22039,
+          "value": 22056,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 17407,
+          "value": 17431,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 16865,
+          "value": 16884,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
-          "value": 16527,
+          "value": 16548,
           "url": "https://github.com/libracoder/kiri"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 14797,
+          "value": 14812,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "Minireel/HGhub: Plug-in media player",
-          "value": 13409,
+          "value": 13414,
           "url": "https://github.com/Minireel/HGhub"
         }
       ]
@@ -124,7 +124,7 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-07T09:21:51Z",
+      "fetchedAt": "2026-12-07T10:46:30Z",
       "error": null,
       "highlights": [
         {
