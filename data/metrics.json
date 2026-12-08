@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:46:30Z",
+  "generatedAt": "2026-12-08T11:34:35Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-07T10:46:28Z",
+      "fetchedAt": "2026-12-08T11:34:33Z",
       "error": null,
       "highlights": [
         {
-          "text": "Hardware design rules you should never break",
-          "value": 270,
-          "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
-        },
-        {
-          "text": "Making open-source models reliable research assistants for mathematicians",
-          "value": 920,
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
-        },
-        {
-          "text": "FreeCAD 26.3 released, moving to three releases a year",
-          "value": 152,
-          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
-        },
-        {
-          "text": "Visited Links Are Purple",
-          "value": 113,
-          "url": "https://dbushell.com/2026/11/16/visited-links/"
-        },
-        {
-          "text": "Chess Openings",
-          "value": 63,
-          "url": "https://chess-visualization.joshuadam.com/"
-        },
-        {
-          "text": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-          "value": 159,
-          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
-        },
-        {
-          "text": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "value": 496,
-          "url": "https://chetaslua.github.io/pelican-ride/"
-        },
-        {
-          "text": "NSA weighing restrictions on AI-powered cryptography work",
-          "value": 333,
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-        },
-        {
-          "text": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-          "value": 17,
-          "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
-        },
-        {
-          "text": "Anonymous Lean proof of resolution of singularities",
+          "text": "Ten years ago I asked HN for help",
           "value": 409,
-          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+          "url": "https://news.ycombinator.com/item?id=50805617"
+        },
+        {
+          "text": "Thank You HN: Six Years of Mathematics",
+          "value": 1086,
+          "url": "https://news.ycombinator.com/item?id=50798828"
+        },
+        {
+          "text": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "value": 644,
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+        },
+        {
+          "text": "Ask HN: Is learning a waste of time?",
+          "value": 758,
+          "url": "https://news.ycombinator.com/item?id=50797973"
+        },
+        {
+          "text": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "value": 48,
+          "url": "https://carol-lyh.github.io/Jeveration/"
+        },
+        {
+          "text": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "value": 263,
+          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+        },
+        {
+          "text": "Finding a zero-day RCE in Zoom's custom video codec",
+          "value": 227,
+          "url": "https://mrbruh.com/zoom/"
+        },
+        {
+          "text": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "value": 350,
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "text": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+          "value": 293,
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+        },
+        {
+          "text": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "value": 382,
+          "url": "https://news.ycombinator.com/item?id=50796504"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-07T10:46:30Z",
+      "fetchedAt": "2026-12-08T11:34:34Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 49802,
+          "value": 50307,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "value": 39913,
+          "value": 40622,
           "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 27133,
+          "value": 27594,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25257,
+          "value": 25301,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 22056,
+          "value": 22304,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 17431,
+          "value": 17702,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 16884,
+          "value": 17122,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
-          "value": 16548,
+          "value": 16726,
           "url": "https://github.com/libracoder/kiri"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 14812,
+          "value": 15101,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
-          "text": "Minireel/HGhub: Plug-in media player",
-          "value": 13414,
-          "url": "https://github.com/Minireel/HGhub"
+          "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
+          "value": 13936,
+          "url": "https://github.com/ersinkoc/phonebox"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-07T10:46:30Z",
+      "fetchedAt": "2026-12-08T11:34:35Z",
       "error": null,
       "highlights": [
         {
-          "text": "Nidal Hasan",
-          "value": 454166,
-          "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
-        },
-        {
-          "text": "Marlyne Barrett",
-          "value": 283626,
-          "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett"
-        },
-        {
-          "text": "Maatrubhumi: May War Rest in Peace",
-          "value": 175025,
-          "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
+          "text": "Killing of Jacky Jie Cai Liang",
+          "value": 164728,
+          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         },
         {
           "text": "Eetha",
-          "value": 166816,
+          "value": 160269,
           "url": "https://en.wikipedia.org/wiki/Eetha"
         },
         {
           "text": "Ramayana (2026 film)",
-          "value": 155816,
+          "value": 146048,
           "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
         },
         {
           "text": "Deaths in 2026",
-          "value": 139218,
+          "value": 144175,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "Amanda Seyfried",
-          "value": 128153,
-          "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried"
+          "text": "Maatrubhumi: May War Rest in Peace",
+          "value": 141419,
+          "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
         },
         {
-          "text": "2009 Fort Hood shooting",
-          "value": 122359,
-          "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+          "text": "Nidal Hasan",
+          "value": 136427,
+          "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
         },
         {
-          "text": "Michael Caine",
-          "value": 108787,
-          "url": "https://en.wikipedia.org/wiki/Michael_Caine"
+          "text": ".xxx",
+          "value": 135078,
+          "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "Scene (2026 film)",
-          "value": 108142,
-          "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+          "text": "Tommy DeVito (American football)",
+          "value": 134079,
+          "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
+        },
+        {
+          "text": "Kevin Godley",
+          "value": 118389,
+          "url": "https://en.wikipedia.org/wiki/Kevin_Godley"
+        },
+        {
+          "text": "List of highest-grossing Indian films",
+          "value": 101499,
+          "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
         }
       ]
     }
