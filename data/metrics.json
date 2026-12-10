@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:17:10Z",
+  "generatedAt": "2026-12-10T14:59:09Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-09T12:17:09Z",
+      "fetchedAt": "2026-12-10T14:59:07Z",
       "error": null,
       "highlights": [
         {
-          "text": "Anneal – Formal verification for Rust programs in Lean 4",
-          "value": 418,
-          "url": "https://github.com/google/anneal"
+          "text": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "value": 1237,
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
         },
         {
-          "text": "Kodak Revives Microfilm for Long-Term Records Preservation",
-          "value": 184,
-          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+          "text": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+          "value": 406,
+          "url": "https://maccus.fr/en/theta-danish-social-network/"
         },
         {
-          "text": "Nano Banana 3",
-          "value": 1121,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          "text": "Qwen-SVG",
+          "value": 176,
+          "url": "https://github.com/QwenLM/Qwen-SVG"
         },
         {
-          "text": "The 10 Levels of Shader Math",
-          "value": 107,
-          "url": "https://fragcoord.xyz/t/tf1bv2g5"
+          "text": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "value": 593,
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
         },
         {
-          "text": "Ask HN: What are the best resources/examples for writing well",
-          "value": 33,
-          "url": "https://news.ycombinator.com/item?id=50820868"
+          "text": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "value": 35,
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
         },
         {
-          "text": "The Intel 8087 chip: logarithm algorithms",
-          "value": 82,
-          "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+          "text": "Raspberry Pi 5 sees suspend to RAM support",
+          "value": 88,
+          "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/"
         },
         {
-          "text": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "value": 912,
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+          "text": "Programming Vehicles in Games",
+          "value": 60,
+          "url": "https://wassimulator.com/blog/programming-vehicles-in-games"
         },
         {
-          "text": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "value": 382,
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+          "text": "Apple tests locking iPhone apps over missed device payments",
+          "value": 145,
+          "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
         },
         {
-          "text": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-          "value": 164,
-          "url": "https://twitter.com/paulmillr/status/2129049156719427881"
+          "text": "Run iOS 27 as an App on Android",
+          "value": 398,
+          "url": "https://github.com/tiann/iDroid"
         },
         {
-          "text": "Vega",
-          "value": 433,
-          "url": "https://www.nianticspatial.com/blog/vega"
+          "text": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+          "value": 30,
+          "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-09T12:17:10Z",
+      "fetchedAt": "2026-12-10T14:59:08Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 50838,
+          "value": 51302,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 27990,
+          "value": 28532,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25343,
+          "value": 25388,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 22808,
+          "value": 23210,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 18001,
+          "value": 18186,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 17360,
+          "value": 17607,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
-          "value": 16935,
+          "value": 17302,
           "url": "https://github.com/libracoder/kiri"
         },
         {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 15502,
-          "url": "https://github.com/erkamyaman/rust-anything"
-        },
-        {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 14749,
+          "value": 16846,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
-          "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
-          "value": 14444,
-          "url": "https://github.com/ersinkoc/phonebox"
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 15849,
+          "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
+          "text": "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "value": 15271,
+          "url": "https://github.com/larpcity/larp"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-09T12:17:10Z",
+      "fetchedAt": "2026-12-10T14:59:09Z",
       "error": null,
       "highlights": [
         {
-          "text": "Primitive accumulation",
-          "value": 329428,
-          "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
-        },
-        {
-          "text": "Frank Miller",
-          "value": 233380,
-          "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+          "text": "Alan Jackson",
+          "value": 262426,
+          "url": "https://en.wikipedia.org/wiki/Alan_Jackson"
         },
         {
           "text": "Killing of Jacky Jie Cai Liang",
-          "value": 185803,
+          "value": 229483,
           "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         },
         {
-          "text": "Alexandria Ocasio-Cortez",
-          "value": 182299,
-          "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
-        },
-        {
           "text": ".xxx",
-          "value": 174320,
+          "value": 169217,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
+          "text": "Alexandria Ocasio-Cortez",
+          "value": 161742,
+          "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+        },
+        {
+          "text": "Frank Miller",
+          "value": 144351,
+          "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+        },
+        {
           "text": "Deaths in 2026",
-          "value": 146353,
+          "value": 141150,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
           "text": "Ramayana (2026 film)",
-          "value": 125585,
+          "value": 110644,
           "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
         },
         {
-          "text": "Eetha",
-          "value": 119595,
-          "url": "https://en.wikipedia.org/wiki/Eetha"
-        },
-        {
-          "text": "Maatrubhumi: May War Rest in Peace",
-          "value": 117620,
-          "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
+          "text": "Primitive accumulation",
+          "value": 105195,
+          "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
         },
         {
           "text": "Avengers: Doomsday",
-          "value": 105352,
+          "value": 102535,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+        },
+        {
+          "text": "Eetha",
+          "value": 98589,
+          "url": "https://en.wikipedia.org/wiki/Eetha"
         }
       ]
     }
