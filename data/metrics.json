@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T16:00:23Z",
+  "generatedAt": "2026-12-12T15:17:42Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-11T16:00:21Z",
+      "fetchedAt": "2026-12-12T15:17:40Z",
       "error": null,
       "highlights": [
         {
-          "text": "OpenFace – a permanent archive for open-source AI models",
-          "value": 306,
-          "url": "https://openface.co/"
+          "text": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+          "value": 166,
+          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
         },
         {
-          "text": "Is your son an open source AI hacker?",
-          "value": 837,
-          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+          "text": "Search smuggling: AI rigs its research to prove its point",
+          "value": 401,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
         },
         {
-          "text": "DeepSeek weighs $250B IPO, filing by February",
-          "value": 304,
-          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+          "text": "What the Old Internet Was and Why It Was Better",
+          "value": 66,
+          "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html"
         },
         {
-          "text": "Radius",
-          "value": 76,
-          "url": "https://earendil.com/posts/radius/"
+          "text": "GPT-6.3 Astra",
+          "value": 1589,
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         },
         {
-          "text": "Whoops We All Relied on Microsoft and Got Burned Again",
-          "value": 298,
-          "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/"
+          "text": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+          "value": 41,
+          "url": "https://engineersneedart.com/blog/phosphor/phosphor.html"
         },
         {
-          "text": "Compromising Global Passport, Visa and Immigration Systems",
-          "value": 284,
-          "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+          "text": "Show HN: Building a Peer to Peer \"Internet\"",
+          "value": 72,
+          "url": "https://github.com/plainprince/pwb"
         },
         {
-          "text": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "value": 404,
-          "url": "https://twitter.com/echinaceous/status/2130878499208724658"
+          "text": "Notes on the TRACE Act",
+          "value": 207,
+          "url": "https://neilmacintyre.com/posts/trace-act/"
         },
         {
-          "text": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-          "value": 76,
-          "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again"
+          "text": "Which UK city leaves you with the most money after rent?",
+          "value": 26,
+          "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026"
         },
         {
-          "text": "IPLisp: A Lisp 1.5 written in IPL-V",
-          "value": 17,
-          "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp"
+          "text": "Theorems That Scale",
+          "value": 31,
+          "url": "https://theorem.dev/blog/theorems-that-scale/"
         },
         {
-          "text": "HashiCorp hasn't updated about the breach since 44 hours",
-          "value": 104,
-          "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+          "text": "How Diplomats See the World",
+          "value": 412,
+          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-11T16:00:22Z",
+      "fetchedAt": "2026-12-12T15:17:41Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 51714,
+          "value": 52005,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 29075,
+          "value": 29405,
           "url": "https://github.com/heydamir/unslop"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25417,
+          "value": 25446,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 23477,
+          "value": 23734,
           "url": "https://github.com/anefzaoui/misterdownloadmanager"
         },
         {
-          "text": "janestreet/agent_skills: Agent skills",
-          "value": 18293,
-          "url": "https://github.com/janestreet/agent_skills"
-        },
-        {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 18202,
+          "value": 18956,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
+          "text": "janestreet/agent_skills: Agent skills",
+          "value": 18438,
+          "url": "https://github.com/janestreet/agent_skills"
+        },
+        {
           "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 18100,
+          "value": 18391,
           "url": "https://github.com/JuneYaooo/rea-video"
         },
         {
-          "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
-          "value": 17473,
+          "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers",
+          "value": 17565,
           "url": "https://github.com/libracoder/kiri"
         },
         {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 16089,
-          "url": "https://github.com/erkamyaman/rust-anything"
+          "text": "larpcity/larp: LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+          "value": 16354,
+          "url": "https://github.com/larpcity/larp"
         },
         {
-          "text": "larpcity/larp: LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-          "value": 15960,
-          "url": "https://github.com/larpcity/larp"
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 16290,
+          "url": "https://github.com/erkamyaman/rust-anything"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-11T16:00:23Z",
+      "fetchedAt": "2026-12-12T15:17:42Z",
       "error": null,
       "highlights": [
         {
-          "text": "Eamonn Holmes",
-          "value": 490657,
-          "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
-        },
-        {
-          "text": "Gadi Eisenkot",
-          "value": 263558,
-          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+          "text": "The Game Awards 2026",
+          "value": 403393,
+          "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
         },
         {
           "text": "Don McLean",
-          "value": 192046,
+          "value": 393476,
           "url": "https://en.wikipedia.org/wiki/Don_McLean"
         },
         {
-          "text": "Killing of Jacky Jie Cai Liang",
-          "value": 175043,
-          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
-        {
-          "text": "Benjamin Netanyahu",
-          "value": 158409,
-          "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
-        },
-        {
-          "text": ".xxx",
-          "value": 148961,
-          "url": "https://en.wikipedia.org/wiki/.xxx"
-        },
-        {
-          "text": "Deaths in 2026",
-          "value": 147983,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-        },
-        {
-          "text": "Jake Dickert",
-          "value": 140057,
-          "url": "https://en.wikipedia.org/wiki/Jake_Dickert"
+          "text": "Gadi Eisenkot",
+          "value": 371420,
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
         },
         {
           "text": "Killing of JonBenét Ramsey",
-          "value": 139972,
+          "value": 226294,
           "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
         },
         {
-          "text": "Avengers: Doomsday",
-          "value": 112083,
-          "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+          "text": "Benjamin Netanyahu",
+          "value": 206154,
+          "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+        },
+        {
+          "text": "Punch (monkey)",
+          "value": 164041,
+          "url": "https://en.wikipedia.org/wiki/Punch_(monkey)"
+        },
+        {
+          "text": "Eamonn Holmes",
+          "value": 160008,
+          "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
+        },
+        {
+          "text": "Manni L. Perez",
+          "value": 155217,
+          "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
+        },
+        {
+          "text": "Deaths in 2026",
+          "value": 149513,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+        },
+        {
+          "text": ".xxx",
+          "value": 139573,
+          "url": "https://en.wikipedia.org/wiki/.xxx"
         }
       ]
     }
