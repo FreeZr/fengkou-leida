@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T15:17:42Z",
+  "generatedAt": "2026-12-13T14:04:26Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-12T15:17:40Z",
+      "fetchedAt": "2026-12-13T14:04:24Z",
       "error": null,
       "highlights": [
         {
-          "text": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-          "value": 166,
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+          "text": "Disappearing White Christmas",
+          "value": 110,
+          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
         },
         {
-          "text": "Search smuggling: AI rigs its research to prove its point",
-          "value": 401,
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+          "text": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+          "value": 148,
+          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
         },
         {
-          "text": "What the Old Internet Was and Why It Was Better",
-          "value": 66,
-          "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html"
+          "text": "Ask HN: What are you optimistic about?",
+          "value": 300,
+          "url": "https://news.ycombinator.com/item?id=50872798"
         },
         {
-          "text": "GPT-6.3 Astra",
-          "value": 1589,
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "text": "Engineered fabric cools skin by up to 12°C in extreme heat",
+          "value": 50,
+          "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
         },
         {
-          "text": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-          "value": 41,
-          "url": "https://engineersneedart.com/blog/phosphor/phosphor.html"
+          "text": "Apple's password reset is offline with error 503",
+          "value": 15,
+          "url": "https://iforgot.apple.com/"
         },
         {
-          "text": "Show HN: Building a Peer to Peer \"Internet\"",
-          "value": 72,
-          "url": "https://github.com/plainprince/pwb"
+          "text": "Memory safe C and C++, checked at compile time",
+          "value": 238,
+          "url": "https://safe-c-project.github.io/"
         },
         {
-          "text": "Notes on the TRACE Act",
-          "value": 207,
-          "url": "https://neilmacintyre.com/posts/trace-act/"
+          "text": "I found re-used images in Alzheimer's papers",
+          "value": 592,
+          "url": "https://science.caseyhandmer.com/alzheimers/"
         },
         {
-          "text": "Which UK city leaves you with the most money after rent?",
-          "value": 26,
-          "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026"
+          "text": "The extended Riemann hypothesis",
+          "value": 411,
+          "url": "https://math.mit.edu/~drew/erh/"
         },
         {
-          "text": "Theorems That Scale",
-          "value": 31,
-          "url": "https://theorem.dev/blog/theorems-that-scale/"
+          "text": "A patching playbook built from 500 merged fixes",
+          "value": 34,
+          "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/"
         },
         {
-          "text": "How Diplomats See the World",
-          "value": 412,
-          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+          "text": "The CertiRocq Verified Compiler",
+          "value": 38,
+          "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-12T15:17:41Z",
+      "fetchedAt": "2026-12-13T14:04:26Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 52005,
+          "value": 52290,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
-          "text": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "value": 29405,
-          "url": "https://github.com/heydamir/unslop"
-        },
-        {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25446,
+          "value": 25456,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
-          "text": "anefzaoui/misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac",
-          "value": 23734,
-          "url": "https://github.com/anefzaoui/misterdownloadmanager"
-        },
-        {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 18956,
+          "value": 22260,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 18438,
+          "value": 18565,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
-          "text": "JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切",
-          "value": 18391,
-          "url": "https://github.com/JuneYaooo/rea-video"
-        },
-        {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers",
-          "value": 17565,
+          "value": 17658,
           "url": "https://github.com/libracoder/kiri"
         },
         {
-          "text": "larpcity/larp: LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-          "value": 16354,
+          "text": "larpcity/larp: LarpCity main repository.",
+          "value": 16621,
           "url": "https://github.com/larpcity/larp"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 16290,
+          "value": 16451,
           "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
+          "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
+          "value": 15853,
+          "url": "https://github.com/ersinkoc/phonebox"
+        },
+        {
+          "text": "Minireel/HGhub: Plug-in media player",
+          "value": 14030,
+          "url": "https://github.com/Minireel/HGhub"
+        },
+        {
+          "text": "patch-gg/pixelfx: 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+          "value": 12552,
+          "url": "https://github.com/patch-gg/pixelfx"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-12T15:17:42Z",
+      "fetchedAt": "2026-12-13T14:04:26Z",
       "error": null,
       "highlights": [
         {
-          "text": "The Game Awards 2026",
-          "value": 403393,
-          "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+          "text": "Anthony Joshua",
+          "value": 440358,
+          "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
         },
         {
-          "text": "Don McLean",
-          "value": 393476,
-          "url": "https://en.wikipedia.org/wiki/Don_McLean"
-        },
-        {
-          "text": "Gadi Eisenkot",
-          "value": 371420,
-          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+          "text": "Tyson Fury",
+          "value": 384550,
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
         },
         {
           "text": "Killing of JonBenét Ramsey",
-          "value": 226294,
+          "value": 262032,
           "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
         },
         {
-          "text": "Benjamin Netanyahu",
-          "value": 206154,
-          "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+          "text": "Martin Bakole",
+          "value": 231750,
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole"
         },
         {
-          "text": "Punch (monkey)",
-          "value": 164041,
-          "url": "https://en.wikipedia.org/wiki/Punch_(monkey)"
+          "text": "Deontay Wilder",
+          "value": 215453,
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder"
         },
         {
-          "text": "Eamonn Holmes",
-          "value": 160008,
-          "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
+          "text": "Wrestlepalooza (2026)",
+          "value": 206907,
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)"
         },
         {
-          "text": "Manni L. Perez",
-          "value": 155217,
-          "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
-        },
-        {
-          "text": "Deaths in 2026",
-          "value": 149513,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+          "text": "Oleksandr Usyk",
+          "value": 171394,
+          "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
         },
         {
           "text": ".xxx",
-          "value": 139573,
+          "value": 150672,
           "url": "https://en.wikipedia.org/wiki/.xxx"
+        },
+        {
+          "text": "Deaths in 2026",
+          "value": 132011,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+        },
+        {
+          "text": "Killing of Jacky Jie Cai Liang",
+          "value": 120297,
+          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ]
     }
