@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:12:18Z",
+  "generatedAt": "2026-12-14T16:37:07Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-14T15:12:15Z",
+      "fetchedAt": "2026-12-14T16:37:01Z",
       "error": null,
       "highlights": [
         {
           "text": "DeepSeek-v4.1-Flash-1214",
-          "value": 696,
+          "value": 1009,
           "url": "https://api-docs.deepseek.com/zh-cn/updates/"
         },
         {
           "text": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-          "value": 845,
+          "value": 1165,
           "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
         },
         {
+          "text": "Algorithmic Wage Experiments Destabilize Nursing",
+          "value": 74,
+          "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay"
+        },
+        {
           "text": "HashiCorp HCP Terraform is still down after the weekend",
-          "value": 105,
+          "value": 217,
           "url": "https://status.hashicorp.com"
         },
         {
+          "text": "Service Degradation on Microsoft 365",
+          "value": 53,
+          "url": "https://status.cloud.microsoft/#2026-12-14"
+        },
+        {
           "text": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-          "value": 218,
+          "value": 293,
           "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
         },
         {
-          "text": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-          "value": 33,
-          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
+          "text": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+          "value": 12,
+          "url": "https://agentjam.com"
         },
         {
-          "text": "Strudel Flow: a flow-based musical sequencer",
-          "value": 41,
-          "url": "https://xyflow.com/strudel-flow"
+          "text": "GPUI Kit 1.0",
+          "value": 47,
+          "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
         },
         {
-          "text": "I’m leaving Canonical and planning to support open source software in Namibia",
-          "value": 563,
-          "url": "https://vurt.org/articles/leaving-canonical/"
+          "text": "Recalculating How We Use WebAssembly",
+          "value": 22,
+          "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
         },
         {
-          "text": "Advent of NT4",
-          "value": 61,
-          "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html"
-        },
-        {
-          "text": "Falsehoods programmers believe about fonts (2018)",
-          "value": 28,
-          "url": "https://github.com/RoelN/Font-Falsehoods"
-        },
-        {
-          "text": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "value": 634,
-          "url": "https://gravitylinux.org/blog/m4-release/"
+          "text": "If Lisp and C made a super-baby",
+          "value": 40,
+          "url": "https://x2c-lang.dev/"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-14T15:12:17Z",
+      "fetchedAt": "2026-12-14T16:37:06Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 52603,
+          "value": 52628,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 25564,
+          "value": 25737,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25490,
+          "value": 25493,
           "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
         },
         {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 18841,
+          "value": 18861,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers",
-          "value": 17868,
+          "value": 17875,
           "url": "https://github.com/libracoder/kiri"
         },
         {
           "text": "larpcity/larp: LarpCity main repository.",
-          "value": 16889,
+          "value": 16905,
           "url": "https://github.com/larpcity/larp"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 16675,
+          "value": 16688,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
-          "value": 16342,
+          "value": 16376,
           "url": "https://github.com/ersinkoc/phonebox"
         },
         {
           "text": "Minireel/HGhub: Plug-in media player",
-          "value": 14079,
+          "value": 14093,
           "url": "https://github.com/Minireel/HGhub"
         },
         {
           "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-          "value": 13597,
+          "value": 13673,
           "url": "https://github.com/Koimsurai/Arke"
         }
       ]
@@ -124,7 +124,7 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-14T15:12:18Z",
+      "fetchedAt": "2026-12-14T16:37:06Z",
       "error": null,
       "highlights": [
         {
