@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T14:04:26Z",
+  "generatedAt": "2026-12-14T15:12:18Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-13T14:04:24Z",
+      "fetchedAt": "2026-12-14T15:12:15Z",
       "error": null,
       "highlights": [
         {
-          "text": "Disappearing White Christmas",
-          "value": 110,
-          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+          "text": "DeepSeek-v4.1-Flash-1214",
+          "value": 696,
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
         },
         {
-          "text": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-          "value": 148,
-          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+          "text": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "value": 845,
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
         },
         {
-          "text": "Ask HN: What are you optimistic about?",
-          "value": 300,
-          "url": "https://news.ycombinator.com/item?id=50872798"
+          "text": "HashiCorp HCP Terraform is still down after the weekend",
+          "value": 105,
+          "url": "https://status.hashicorp.com"
         },
         {
-          "text": "Engineered fabric cools skin by up to 12°C in extreme heat",
-          "value": 50,
-          "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+          "text": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+          "value": 218,
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
         },
         {
-          "text": "Apple's password reset is offline with error 503",
-          "value": 15,
-          "url": "https://iforgot.apple.com/"
+          "text": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "value": 33,
+          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
         },
         {
-          "text": "Memory safe C and C++, checked at compile time",
-          "value": 238,
-          "url": "https://safe-c-project.github.io/"
+          "text": "Strudel Flow: a flow-based musical sequencer",
+          "value": 41,
+          "url": "https://xyflow.com/strudel-flow"
         },
         {
-          "text": "I found re-used images in Alzheimer's papers",
-          "value": 592,
-          "url": "https://science.caseyhandmer.com/alzheimers/"
+          "text": "I’m leaving Canonical and planning to support open source software in Namibia",
+          "value": 563,
+          "url": "https://vurt.org/articles/leaving-canonical/"
         },
         {
-          "text": "The extended Riemann hypothesis",
-          "value": 411,
-          "url": "https://math.mit.edu/~drew/erh/"
+          "text": "Advent of NT4",
+          "value": 61,
+          "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html"
         },
         {
-          "text": "A patching playbook built from 500 merged fixes",
-          "value": 34,
-          "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/"
+          "text": "Falsehoods programmers believe about fonts (2018)",
+          "value": 28,
+          "url": "https://github.com/RoelN/Font-Falsehoods"
         },
         {
-          "text": "The CertiRocq Verified Compiler",
-          "value": 38,
-          "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/"
+          "text": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "value": 634,
+          "url": "https://gravitylinux.org/blog/m4-release/"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-13T14:04:26Z",
+      "fetchedAt": "2026-12-14T15:12:17Z",
       "error": null,
       "highlights": [
         {
           "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 52290,
+          "value": 52603,
           "url": "https://github.com/storytold/craft-anything"
         },
         {
-          "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25456,
-          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
-        },
-        {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 22260,
+          "value": 25564,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
+          "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
+          "value": 25490,
+          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
+        },
+        {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 18565,
+          "value": 18841,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers",
-          "value": 17658,
+          "value": 17868,
           "url": "https://github.com/libracoder/kiri"
         },
         {
           "text": "larpcity/larp: LarpCity main repository.",
-          "value": 16621,
+          "value": 16889,
           "url": "https://github.com/larpcity/larp"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 16451,
+          "value": 16675,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
-          "value": 15853,
+          "value": 16342,
           "url": "https://github.com/ersinkoc/phonebox"
         },
         {
           "text": "Minireel/HGhub: Plug-in media player",
-          "value": 14030,
+          "value": 14079,
           "url": "https://github.com/Minireel/HGhub"
         },
         {
-          "text": "patch-gg/pixelfx: 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-          "value": 12552,
-          "url": "https://github.com/patch-gg/pixelfx"
+          "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+          "value": 13597,
+          "url": "https://github.com/Koimsurai/Arke"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-13T14:04:26Z",
+      "fetchedAt": "2026-12-14T15:12:18Z",
       "error": null,
       "highlights": [
         {
-          "text": "Anthony Joshua",
-          "value": 440358,
-          "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
-        },
-        {
-          "text": "Tyson Fury",
-          "value": 384550,
-          "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
+          "text": "Lee Majors",
+          "value": 735726,
+          "url": "https://en.wikipedia.org/wiki/Lee_Majors"
         },
         {
           "text": "Killing of JonBenét Ramsey",
-          "value": 262032,
+          "value": 305916,
           "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
         },
         {
-          "text": "Martin Bakole",
-          "value": 231750,
-          "url": "https://en.wikipedia.org/wiki/Martin_Bakole"
-        },
-        {
-          "text": "Deontay Wilder",
-          "value": 215453,
-          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder"
-        },
-        {
-          "text": "Wrestlepalooza (2026)",
-          "value": 206907,
-          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)"
-        },
-        {
-          "text": "Oleksandr Usyk",
-          "value": 171394,
-          "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+          "text": "UFC 335",
+          "value": 211554,
+          "url": "https://en.wikipedia.org/wiki/UFC_335"
         },
         {
           "text": ".xxx",
-          "value": 150672,
+          "value": 155161,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
+          "text": "Deen Castronovo",
+          "value": 150053,
+          "url": "https://en.wikipedia.org/wiki/Deen_Castronovo"
+        },
+        {
           "text": "Deaths in 2026",
-          "value": 132011,
+          "value": 149864,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
           "text": "Killing of Jacky Jie Cai Liang",
-          "value": 120297,
+          "value": 137892,
           "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+        },
+        {
+          "text": "Avengers: Doomsday",
+          "value": 134678,
+          "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+        },
+        {
+          "text": "Diego Lopes (fighter)",
+          "value": 131677,
+          "url": "https://en.wikipedia.org/wiki/Diego_Lopes_(fighter)"
+        },
+        {
+          "text": "Dick Van Dyke",
+          "value": 130299,
+          "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
         }
       ]
     }
