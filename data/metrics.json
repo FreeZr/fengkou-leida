@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T16:37:07Z",
+  "generatedAt": "2026-12-15T19:58:20Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-14T16:37:01Z",
+      "fetchedAt": "2026-12-15T19:58:17Z",
       "error": null,
       "highlights": [
         {
-          "text": "DeepSeek-v4.1-Flash-1214",
-          "value": 1009,
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+          "text": "Researcher releases iOS zero-day after no response from Apple",
+          "value": 1088,
+          "url": "https://github.com/lostfnm/hotd0g"
         },
         {
-          "text": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-          "value": 1165,
-          "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+          "text": "OpenPilot 1.0",
+          "value": 92,
+          "url": "https://blog.comma.ai/openpilot1.0/"
         },
         {
-          "text": "Algorithmic Wage Experiments Destabilize Nursing",
-          "value": 74,
-          "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay"
+          "text": "Fibmalloc, the new fastest general-purpose memory allocator",
+          "value": 83,
+          "url": "https://github.com/rfgplk/fibmalloc"
         },
         {
-          "text": "HashiCorp HCP Terraform is still down after the weekend",
-          "value": 217,
-          "url": "https://status.hashicorp.com"
+          "text": "Ask HN: How do I stop getting dumber",
+          "value": 358,
+          "url": "https://news.ycombinator.com/item?id=50906074"
         },
         {
-          "text": "Service Degradation on Microsoft 365",
-          "value": 53,
-          "url": "https://status.cloud.microsoft/#2026-12-14"
+          "text": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+          "value": 101,
+          "url": "https://jo3-l.dev/posts/chonky-sdk/"
         },
         {
-          "text": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-          "value": 293,
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+          "text": "Go Contributions in the LLM Era",
+          "value": 174,
+          "url": "https://go.dev/blog/llm-era"
         },
         {
-          "text": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-          "value": 12,
-          "url": "https://agentjam.com"
+          "text": "ZRuby: A Ruby Implementation in Zig",
+          "value": 121,
+          "url": "https://github.com/tenderlove/zruby"
         },
         {
-          "text": "GPUI Kit 1.0",
-          "value": 47,
-          "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"
+          "text": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "value": 69,
+          "url": "https://news.ycombinator.com/item?id=50908326"
         },
         {
-          "text": "Recalculating How We Use WebAssembly",
-          "value": 22,
-          "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/"
+          "text": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+          "value": 103,
+          "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html"
         },
         {
-          "text": "If Lisp and C made a super-baby",
-          "value": 40,
-          "url": "https://x2c-lang.dev/"
+          "text": "Sprites 2",
+          "value": 64,
+          "url": "https://docs.fly.io/sprites/sprites-2/overview"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-14T16:37:06Z",
+      "fetchedAt": "2026-12-15T19:58:18Z",
       "error": null,
       "highlights": [
         {
-          "text": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own.",
-          "value": 52628,
-          "url": "https://github.com/storytold/craft-anything"
-        },
-        {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 25737,
+          "value": 28074,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
-          "text": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
-          "value": 25493,
-          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
-        },
-        {
           "text": "janestreet/agent_skills: Agent skills",
-          "value": 18861,
+          "value": 19126,
           "url": "https://github.com/janestreet/agent_skills"
         },
         {
           "text": "libracoder/kiri: Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers",
-          "value": 17875,
+          "value": 18016,
           "url": "https://github.com/libracoder/kiri"
         },
         {
-          "text": "larpcity/larp: LarpCity main repository.",
-          "value": 16905,
-          "url": "https://github.com/larpcity/larp"
-        },
-        {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 16688,
+          "value": 16897,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
-          "value": 16376,
+          "value": 16846,
           "url": "https://github.com/ersinkoc/phonebox"
         },
         {
+          "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+          "value": 15010,
+          "url": "https://github.com/Koimsurai/Arke"
+        },
+        {
           "text": "Minireel/HGhub: Plug-in media player",
-          "value": 14093,
+          "value": 14245,
           "url": "https://github.com/Minireel/HGhub"
         },
         {
-          "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-          "value": 13673,
-          "url": "https://github.com/Koimsurai/Arke"
+          "text": "tiann/iDroid: Open an app. You're in iOS.",
+          "value": 13869,
+          "url": "https://github.com/tiann/iDroid"
+        },
+        {
+          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
+          "value": 12223,
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        {
+          "text": "gelenmedya/rustyfiles: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Ex",
+          "value": 11540,
+          "url": "https://github.com/gelenmedya/rustyfiles"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-14T16:37:06Z",
+      "fetchedAt": "2026-12-15T19:58:19Z",
       "error": null,
       "highlights": [
         {
           "text": "Lee Majors",
-          "value": 735726,
+          "value": 385034,
           "url": "https://en.wikipedia.org/wiki/Lee_Majors"
         },
         {
           "text": "Killing of JonBenét Ramsey",
-          "value": 305916,
+          "value": 275118,
           "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
         },
         {
-          "text": "UFC 335",
-          "value": 211554,
-          "url": "https://en.wikipedia.org/wiki/UFC_335"
+          "text": "Avengers: Doomsday",
+          "value": 193043,
+          "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
           "text": ".xxx",
-          "value": 155161,
+          "value": 164874,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
           "text": "Deen Castronovo",
-          "value": 150053,
+          "value": 162964,
           "url": "https://en.wikipedia.org/wiki/Deen_Castronovo"
         },
         {
           "text": "Deaths in 2026",
-          "value": 149864,
+          "value": 156043,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "Killing of Jacky Jie Cai Liang",
-          "value": 137892,
-          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
-        {
-          "text": "Avengers: Doomsday",
-          "value": 134678,
-          "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-        },
-        {
-          "text": "Diego Lopes (fighter)",
-          "value": 131677,
-          "url": "https://en.wikipedia.org/wiki/Diego_Lopes_(fighter)"
+          "text": "The Lord of the Rings: The Hunt for Gollum",
+          "value": 130078,
+          "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Hunt_for_Gollum"
         },
         {
           "text": "Dick Van Dyke",
-          "value": 130299,
+          "value": 119991,
           "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
+        },
+        {
+          "text": "Killing of Jacky Jie Cai Liang",
+          "value": 119127,
+          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+        },
+        {
+          "text": "G20",
+          "value": 107176,
+          "url": "https://en.wikipedia.org/wiki/G20"
         }
       ]
     }
