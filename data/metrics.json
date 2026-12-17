@@ -1,130 +1,181 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:01:48Z",
+  "generatedAt": "2026-12-17T06:50:24Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-16T12:01:47Z",
+      "fetchedAt": "2026-12-17T06:50:21Z",
       "error": null,
       "highlights": [
         {
-          "text": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-          "value": 130,
-          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+          "text": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "value": 1135,
+          "url": "https://news.ycombinator.com/item?id=50927980"
         },
         {
-          "text": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-          "value": 71,
-          "url": "https://cloud-lab-lovis.vercel.app"
+          "text": "The end of Anna's Archive",
+          "value": 2833,
+          "url": "https://annas-archive.gl/"
         },
         {
-          "text": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-          "value": 753,
-          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+          "text": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+          "value": 173,
+          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
         },
         {
-          "text": "Researcher releases iOS zero-day after no response from Apple",
-          "value": 2266,
-          "url": "https://github.com/lostfnm/hotd0g"
+          "text": "Own Your Phone",
+          "value": 979,
+          "url": "https://www.ownyourphone.org/"
         },
         {
-          "text": "AI attack tools are making margin calls on tech debt",
-          "value": 260,
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+          "text": "Linux privilege escalation on every kernel from v4.20",
+          "value": 300,
+          "url": "https://seclists.org/oss-sec/2026/q4/1214"
         },
         {
-          "text": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-          "value": 1,
-          "url": "https://www.ycombinator.com/companies/truevault"
+          "text": "Windscribe Is Leaving Canada",
+          "value": 309,
+          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
         },
         {
-          "text": "Pwned Rewind: Your Data Breach History in Review",
-          "value": 18,
-          "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"
+          "text": "FreeBSD 15.2 Release",
+          "value": 30,
+          "url": "https://www.freebsd.org/releases/15.2R/relnotes/"
         },
         {
-          "text": "OpenPilot 1.0",
-          "value": 919,
-          "url": "https://blog.comma.ai/openpilot1.0/"
+          "text": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+          "value": 129,
+          "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
         },
         {
-          "text": "Myths of Maths: The Golden Ratio",
-          "value": 53,
-          "url": "https://plus.maths.org/myths-maths-golden-ratio"
+          "text": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+          "value": 409,
+          "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
         },
         {
-          "text": "North Korea behind 83% of global crypto theft in 2026, report says",
-          "value": 92,
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/"
+          "text": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "value": 244,
+          "url": "https://wisdomtable.ai/"
         }
       ]
     },
     {
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
-      "status": "error",
-      "fetchedAt": "2026-12-16T12:01:48Z",
-      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
-      "highlights": []
+      "status": "ok",
+      "fetchedAt": "2026-12-17T06:50:23Z",
+      "error": null,
+      "highlights": [
+        {
+          "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "value": 30372,
+          "url": "https://github.com/wrong-nebula/sculta"
+        },
+        {
+          "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "value": 21004,
+          "url": "https://github.com/walidboulanouar/freefall"
+        },
+        {
+          "text": "janestreet/agent_skills: Agent skills",
+          "value": 19806,
+          "url": "https://github.com/janestreet/agent_skills"
+        },
+        {
+          "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
+          "value": 17467,
+          "url": "https://github.com/ersinkoc/phonebox"
+        },
+        {
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 17156,
+          "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
+          "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+          "value": 16487,
+          "url": "https://github.com/Koimsurai/Arke"
+        },
+        {
+          "text": "tiann/iDroid: Open an app. You're in iOS.",
+          "value": 14902,
+          "url": "https://github.com/tiann/iDroid"
+        },
+        {
+          "text": "Minireel/HGhub: Plug-in media player",
+          "value": 14299,
+          "url": "https://github.com/Minireel/HGhub"
+        },
+        {
+          "text": "gelenmedya/rustyfiles: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Ex",
+          "value": 13455,
+          "url": "https://github.com/gelenmedya/rustyfiles"
+        },
+        {
+          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
+          "value": 12677,
+          "url": "https://github.com/microsoft/FreeHand"
+        }
+      ]
     },
     {
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-16T12:01:48Z",
+      "fetchedAt": "2026-12-17T06:50:23Z",
       "error": null,
       "highlights": [
         {
           "text": "Avengers: Doomsday",
-          "value": 595017,
+          "value": 1499071,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
-          "text": "Killing of JonBenét Ramsey",
-          "value": 238596,
-          "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
+          "text": "Ah Meng",
+          "value": 383741,
+          "url": "https://en.wikipedia.org/wiki/Ah_Meng"
         },
         {
           "text": ".xxx",
-          "value": 175968,
+          "value": 221697,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
+          "text": "Killing of JonBenét Ramsey",
+          "value": 210496,
+          "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
+        },
+        {
+          "text": "Dune: Part Three",
+          "value": 188172,
+          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+        },
+        {
+          "text": "Anna's Archive",
+          "value": 174912,
+          "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+        },
+        {
+          "text": "Avengers: Secret Wars",
+          "value": 163040,
+          "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
+        },
+        {
+          "text": "Bucky Irving",
+          "value": 160013,
+          "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
+        },
+        {
           "text": "Deaths in 2026",
-          "value": 144993,
+          "value": 140260,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "The Lord of the Rings: The Hunt for Gollum",
-          "value": 140450,
-          "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Hunt_for_Gollum"
-        },
-        {
-          "text": "Killing of Jacky Jie Cai Liang",
-          "value": 133012,
-          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
-        {
           "text": "Jeff Bezos",
-          "value": 124754,
+          "value": 97143,
           "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
-        },
-        {
-          "text": "Lee Majors",
-          "value": 121015,
-          "url": "https://en.wikipedia.org/wiki/Lee_Majors"
-        },
-        {
-          "text": "G20",
-          "value": 114516,
-          "url": "https://en.wikipedia.org/wiki/G20"
-        },
-        {
-          "text": "King (2026 film)",
-          "value": 108216,
-          "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
         }
       ]
     }
