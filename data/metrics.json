@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:50:24Z",
+  "generatedAt": "2026-12-18T06:09:16Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-17T06:50:21Z",
+      "fetchedAt": "2026-12-18T06:09:14Z",
       "error": null,
       "highlights": [
         {
-          "text": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-          "value": 1135,
-          "url": "https://news.ycombinator.com/item?id=50927980"
+          "text": "The Hacker News community in your city",
+          "value": 72,
+          "url": "https://meet.hn"
         },
         {
-          "text": "The end of Anna's Archive",
-          "value": 2833,
-          "url": "https://annas-archive.gl/"
+          "text": "Mistral 5 Nano and Flash",
+          "value": 1171,
+          "url": "https://mistral.ai/news/mistral-5/"
         },
         {
-          "text": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-          "value": 173,
-          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+          "text": "Bill C-22's passage is a generational mistake",
+          "value": 1407,
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
         },
         {
-          "text": "Own Your Phone",
-          "value": 979,
-          "url": "https://www.ownyourphone.org/"
+          "text": "Gmail \"Send as\" for third-party accounts is staying",
+          "value": 192,
+          "url": "https://support.google.com/mail/answer/17101213?hl=en"
         },
         {
-          "text": "Linux privilege escalation on every kernel from v4.20",
-          "value": 300,
-          "url": "https://seclists.org/oss-sec/2026/q4/1214"
+          "text": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "value": 11,
+          "url": "https://github.com/web-casa/divemakeup"
         },
         {
-          "text": "Windscribe Is Leaving Canada",
-          "value": 309,
-          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+          "text": "Goodbye Electron: Native desktop and web on Rune",
+          "value": 886,
+          "url": "https://opencode.ai/changelog/v2.6.0"
         },
         {
-          "text": "FreeBSD 15.2 Release",
-          "value": 30,
-          "url": "https://www.freebsd.org/releases/15.2R/relnotes/"
+          "text": "Keycloak authentication bypass/account takeover vulnerability",
+          "value": 328,
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
         },
         {
-          "text": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-          "value": 129,
-          "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+          "text": "Mathocalypse Tracker",
+          "value": 117,
+          "url": "https://defensesindepth.bio/mathocalypse-tracker/"
         },
         {
-          "text": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-          "value": 409,
-          "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+          "text": "Internet Friends",
+          "value": 2395,
+          "url": "https://xkcd.com/3338/"
         },
         {
-          "text": "Show HN: I'm 80 and built a wisdom playground with AI",
-          "value": 244,
-          "url": "https://wisdomtable.ai/"
+          "text": "Formally Verifying Signal's Security at the Machine-Code Level",
+          "value": 41,
+          "url": "https://arxiv.org/abs/2612.26424"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-17T06:50:23Z",
+      "fetchedAt": "2026-12-18T06:09:16Z",
       "error": null,
       "highlights": [
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 30372,
+          "value": 31556,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 21004,
+          "value": 27100,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
-          "text": "janestreet/agent_skills: Agent skills",
-          "value": 19806,
-          "url": "https://github.com/janestreet/agent_skills"
-        },
-        {
           "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
-          "value": 17467,
+          "value": 17888,
           "url": "https://github.com/ersinkoc/phonebox"
         },
         {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 17156,
-          "url": "https://github.com/erkamyaman/rust-anything"
-        },
-        {
           "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-          "value": 16487,
+          "value": 17483,
           "url": "https://github.com/Koimsurai/Arke"
         },
         {
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 17315,
+          "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
           "text": "tiann/iDroid: Open an app. You're in iOS.",
-          "value": 14902,
+          "value": 15732,
           "url": "https://github.com/tiann/iDroid"
         },
         {
-          "text": "Minireel/HGhub: Plug-in media player",
-          "value": 14299,
-          "url": "https://github.com/Minireel/HGhub"
-        },
-        {
           "text": "gelenmedya/rustyfiles: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Ex",
-          "value": 13455,
+          "value": 14305,
           "url": "https://github.com/gelenmedya/rustyfiles"
         },
         {
+          "text": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+          "value": 13451,
+          "url": "https://github.com/skuza-oss/vodka"
+        },
+        {
           "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
-          "value": 12677,
+          "value": 13112,
           "url": "https://github.com/microsoft/FreeHand"
+        },
+        {
+          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+          "value": 12940,
+          "url": "https://github.com/rokartur/rscode"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-17T06:50:23Z",
+      "fetchedAt": "2026-12-18T06:09:16Z",
       "error": null,
       "highlights": [
         {
           "text": "Avengers: Doomsday",
-          "value": 1499071,
+          "value": 1370914,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
-          "text": "Ah Meng",
-          "value": 383741,
-          "url": "https://en.wikipedia.org/wiki/Ah_Meng"
-        },
-        {
           "text": ".xxx",
-          "value": 221697,
+          "value": 261224,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
+          "text": "Avengers: Secret Wars",
+          "value": 231356,
+          "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
+        },
+        {
+          "text": "Anna's Archive",
+          "value": 229018,
+          "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+        },
+        {
           "text": "Killing of JonBenét Ramsey",
-          "value": 210496,
+          "value": 199747,
           "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
         },
         {
           "text": "Dune: Part Three",
-          "value": 188172,
+          "value": 199139,
           "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
         },
         {
-          "text": "Anna's Archive",
-          "value": 174912,
-          "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+          "text": "Ah Meng",
+          "value": 171958,
+          "url": "https://en.wikipedia.org/wiki/Ah_Meng"
         },
         {
-          "text": "Avengers: Secret Wars",
-          "value": 163040,
-          "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
-        },
-        {
-          "text": "Bucky Irving",
-          "value": 160013,
-          "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
+          "text": "Howard Lutnick",
+          "value": 153606,
+          "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
         },
         {
           "text": "Deaths in 2026",
-          "value": 140260,
+          "value": 138255,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "Jeff Bezos",
-          "value": 97143,
-          "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+          "text": "Library Genesis",
+          "value": 116417,
+          "url": "https://en.wikipedia.org/wiki/Library_Genesis"
         }
       ]
     }
