@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:09:16Z",
+  "generatedAt": "2026-12-19T05:53:12Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-18T06:09:14Z",
+      "fetchedAt": "2026-12-19T05:53:10Z",
       "error": null,
       "highlights": [
         {
-          "text": "The Hacker News community in your city",
-          "value": 72,
-          "url": "https://meet.hn"
+          "text": "Expanding our safeguards on AI research",
+          "value": 287,
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         },
         {
-          "text": "Mistral 5 Nano and Flash",
-          "value": 1171,
-          "url": "https://mistral.ai/news/mistral-5/"
+          "text": "Anna's Archive Torrent Swarm Triage",
+          "value": 999,
+          "url": "https://project-elyx.github.io/ATor/"
         },
         {
-          "text": "Bill C-22's passage is a generational mistake",
-          "value": 1407,
-          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+          "text": "Muse Glimmer 1.5",
+          "value": 434,
+          "url": "https://dev.meta.ai/models/muse-glimmer"
         },
         {
-          "text": "Gmail \"Send as\" for third-party accounts is staying",
-          "value": 192,
-          "url": "https://support.google.com/mail/answer/17101213?hl=en"
+          "text": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+          "value": 131,
+          "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
         },
         {
-          "text": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-          "value": 11,
-          "url": "https://github.com/web-casa/divemakeup"
+          "text": "Ask HN: How can one help improve open models?",
+          "value": 116,
+          "url": "https://news.ycombinator.com/item?id=50960937"
         },
         {
-          "text": "Goodbye Electron: Native desktop and web on Rune",
-          "value": 886,
-          "url": "https://opencode.ai/changelog/v2.6.0"
+          "text": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+          "value": 224,
+          "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
         },
         {
-          "text": "Keycloak authentication bypass/account takeover vulnerability",
-          "value": 328,
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+          "text": "New versions of CockroachDB are going to be closed source",
+          "value": 290,
+          "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
         },
         {
-          "text": "Mathocalypse Tracker",
-          "value": 117,
-          "url": "https://defensesindepth.bio/mathocalypse-tracker/"
+          "text": "1970s Houseplants",
+          "value": 42,
+          "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html"
         },
         {
-          "text": "Internet Friends",
-          "value": 2395,
-          "url": "https://xkcd.com/3338/"
+          "text": "Three bugs in Anthropic's verified Rattle parser",
+          "value": 394,
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
         },
         {
-          "text": "Formally Verifying Signal's Security at the Machine-Code Level",
-          "value": 41,
-          "url": "https://arxiv.org/abs/2612.26424"
+          "text": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+          "value": 258,
+          "url": "https://github.com/V3sr/chonk.cpp"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-18T06:09:16Z",
+      "fetchedAt": "2026-12-19T05:53:11Z",
       "error": null,
       "highlights": [
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 31556,
+          "value": 32481,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 27100,
+          "value": 31312,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
-          "text": "ersinkoc/phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates fo",
-          "value": 17888,
-          "url": "https://github.com/ersinkoc/phonebox"
-        },
-        {
           "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-          "value": 17483,
+          "value": 18530,
           "url": "https://github.com/Koimsurai/Arke"
         },
         {
+          "text": "ersinkoc/phonebox: Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC sta",
+          "value": 18240,
+          "url": "https://github.com/ersinkoc/phonebox"
+        },
+        {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 17315,
+          "value": 17475,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "tiann/iDroid: Open an app. You're in iOS.",
-          "value": 15732,
+          "value": 16433,
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "gelenmedya/rustyfiles: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Ex",
-          "value": 14305,
+          "value": 15035,
           "url": "https://github.com/gelenmedya/rustyfiles"
         },
         {
           "text": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-          "value": 13451,
+          "value": 14200,
           "url": "https://github.com/skuza-oss/vodka"
         },
         {
-          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
-          "value": 13112,
-          "url": "https://github.com/microsoft/FreeHand"
+          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+          "value": 13526,
+          "url": "https://github.com/rokartur/rscode"
         },
         {
-          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 12940,
-          "url": "https://github.com/rokartur/rscode"
+          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
+          "value": 13449,
+          "url": "https://github.com/microsoft/FreeHand"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-18T06:09:16Z",
+      "fetchedAt": "2026-12-19T05:53:12Z",
       "error": null,
       "highlights": [
         {
           "text": "Avengers: Doomsday",
-          "value": 1370914,
+          "value": 1372452,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
           "text": ".xxx",
-          "value": 261224,
+          "value": 314966,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "Avengers: Secret Wars",
-          "value": 231356,
-          "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
-        },
-        {
-          "text": "Anna's Archive",
-          "value": 229018,
-          "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
-        },
-        {
-          "text": "Killing of JonBenét Ramsey",
-          "value": 199747,
-          "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
-        },
-        {
           "text": "Dune: Part Three",
-          "value": 199139,
+          "value": 294002,
           "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
         },
         {
-          "text": "Ah Meng",
-          "value": 171958,
-          "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+          "text": "Avengers: Secret Wars",
+          "value": 262411,
+          "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
         },
         {
-          "text": "Howard Lutnick",
-          "value": 153606,
-          "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+          "text": "Killing of JonBenét Ramsey",
+          "value": 182134,
+          "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
+        },
+        {
+          "text": "XXX (film series)",
+          "value": 142259,
+          "url": "https://en.wikipedia.org/wiki/XXX_(film_series)"
         },
         {
           "text": "Deaths in 2026",
-          "value": 138255,
+          "value": 137205,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "Library Genesis",
-          "value": 116417,
-          "url": "https://en.wikipedia.org/wiki/Library_Genesis"
+          "text": "Harvest now, decrypt later",
+          "value": 126206,
+          "url": "https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later"
+        },
+        {
+          "text": "Jeff Bezos",
+          "value": 118402,
+          "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+        },
+        {
+          "text": "Luigi Mangione",
+          "value": 115920,
+          "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
         }
       ]
     }
