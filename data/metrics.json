@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:51:20Z",
+  "generatedAt": "2026-12-21T06:46:41Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-20T05:51:19Z",
+      "fetchedAt": "2026-12-21T06:46:39Z",
       "error": null,
       "highlights": [
         {
-          "text": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "value": 160,
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+          "text": "Goodbye, Anthropic",
+          "value": 1053,
+          "url": "https://verne.sh/goodbye-anthropic/"
         },
         {
-          "text": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "value": 1290,
-          "url": "https://news.ycombinator.com/item?id=50968353"
+          "text": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "value": 495,
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
         },
         {
-          "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-          "value": 177,
-          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+          "text": "EY study: 58% employees say checking the output of AI agents takes more effort",
+          "value": 199,
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
         },
         {
-          "text": "AMD's Venice SoC: Navigating the Data Canals",
-          "value": 29,
-          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+          "text": "7,500 GitHub repos adopted MITNC in 48 hours",
+          "value": 17,
+          "url": "https://mitncpulse.dev/"
         },
         {
-          "text": "Don't pay Claude API rates",
-          "value": 621,
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+          "text": "I got a live feed of everyone's Gemini chat titles",
+          "value": 634,
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
         },
         {
-          "text": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-          "value": 36,
-          "url": "https://github.com/gianklug/esp-dect"
+          "text": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "value": 133,
+          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
         },
         {
-          "text": "What code looks like when you're blind",
-          "value": 289,
-          "url": "https://quin.fyi/posts/what-code-looks-like.html"
+          "text": "Anthropic to block Claude from being used to pretrain new AI models",
+          "value": 383,
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
         },
         {
-          "text": "City Wikis could make the internet kinda fun again",
-          "value": 233,
-          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
+          "text": "Ask HN: What are your predictions for 2027?",
+          "value": 491,
+          "url": "https://news.ycombinator.com/item?id=50977627"
         },
         {
-          "text": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-          "value": 263,
-          "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
+          "text": "The rise and fall of hallucinated citations",
+          "value": 46,
+          "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/"
         },
         {
-          "text": "Notes from atop the A.I. summit",
-          "value": 223,
-          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+          "text": "Mistral 5 Architecture Notes",
+          "value": 411,
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-20T05:51:20Z",
+      "fetchedAt": "2026-12-21T06:46:40Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 34318,
+          "value": 36855,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 33333,
+          "value": 34444,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 21932,
+          "value": 26922,
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-          "value": 20148,
+          "value": 21810,
           "url": "https://github.com/Koimsurai/Arke"
         },
         {
           "text": "ersinkoc/phonebox: Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC sta",
-          "value": 18460,
+          "value": 18752,
           "url": "https://github.com/ersinkoc/phonebox"
         },
         {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 17645,
-          "url": "https://github.com/erkamyaman/rust-anything"
-        },
-        {
           "text": "tiann/iDroid: Open an app. You're in iOS.",
-          "value": 17208,
+          "value": 17845,
           "url": "https://github.com/tiann/iDroid"
         },
         {
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 17782,
+          "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
           "text": "gelenmedya/rustyfiles: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Ex",
-          "value": 15970,
+          "value": 17080,
           "url": "https://github.com/gelenmedya/rustyfiles"
         },
         {
           "text": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-          "value": 15137,
+          "value": 16343,
           "url": "https://github.com/skuza-oss/vodka"
         },
         {
-          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 13857,
-          "url": "https://github.com/rokartur/rscode"
+          "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "value": 15374,
+          "url": "https://github.com/the-shop/mitnc"
         }
       ]
     },
@@ -124,7 +124,7 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-20T05:51:20Z",
+      "fetchedAt": "2026-12-21T06:46:41Z",
       "error": null,
       "highlights": [
         {
