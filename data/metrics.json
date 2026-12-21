@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T06:46:41Z",
+  "generatedAt": "2026-12-21T08:06:52Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-21T06:46:39Z",
+      "fetchedAt": "2026-12-21T08:06:50Z",
       "error": null,
       "highlights": [
         {
-          "text": "Goodbye, Anthropic",
-          "value": 1053,
-          "url": "https://verne.sh/goodbye-anthropic/"
-        },
-        {
-          "text": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "value": 495,
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
-        },
-        {
-          "text": "EY study: 58% employees say checking the output of AI agents takes more effort",
-          "value": 199,
-          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
-        },
-        {
-          "text": "7,500 GitHub repos adopted MITNC in 48 hours",
-          "value": 17,
-          "url": "https://mitncpulse.dev/"
-        },
-        {
           "text": "I got a live feed of everyone's Gemini chat titles",
-          "value": 634,
+          "value": 699,
           "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
         },
         {
           "text": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-          "value": 133,
+          "value": 160,
           "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
         },
         {
-          "text": "Anthropic to block Claude from being used to pretrain new AI models",
-          "value": 383,
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-        },
-        {
           "text": "Ask HN: What are your predictions for 2027?",
-          "value": 491,
+          "value": 525,
           "url": "https://news.ycombinator.com/item?id=50977627"
         },
         {
-          "text": "The rise and fall of hallucinated citations",
-          "value": 46,
-          "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/"
+          "text": "Anthropic to block Claude from being used to pretrain new AI models",
+          "value": 479,
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
         },
         {
           "text": "Mistral 5 Architecture Notes",
-          "value": 411,
+          "value": 431,
           "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+        },
+        {
+          "text": "It took me 13 years to build a successor to Excel VBA",
+          "value": 76,
+          "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
+        },
+        {
+          "text": "Unexpected goal drift during use of an internal model",
+          "value": 232,
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+        },
+        {
+          "text": "Rocq4All: A certified kernel for Lean and Rocq",
+          "value": 21,
+          "url": "https://galilei.com/research/who-specs-the-provers/"
+        },
+        {
+          "text": "The rise and fall of hallucinated citations",
+          "value": 58,
+          "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/"
+        },
+        {
+          "text": "MIT IAP 2027",
+          "value": 41,
+          "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-21T06:46:40Z",
+      "fetchedAt": "2026-12-21T08:06:51Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 36855,
+          "value": 37051,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 34444,
+          "value": 34526,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 26922,
+          "value": 27195,
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-          "value": 21810,
+          "value": 21924,
           "url": "https://github.com/Koimsurai/Arke"
         },
         {
           "text": "ersinkoc/phonebox: Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC sta",
-          "value": 18752,
+          "value": 18759,
           "url": "https://github.com/ersinkoc/phonebox"
         },
         {
           "text": "tiann/iDroid: Open an app. You're in iOS.",
-          "value": 17845,
+          "value": 17892,
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 17782,
+          "value": 17788,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "gelenmedya/rustyfiles: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Ex",
-          "value": 17080,
+          "value": 17152,
           "url": "https://github.com/gelenmedya/rustyfiles"
         },
         {
           "text": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-          "value": 16343,
+          "value": 16410,
           "url": "https://github.com/skuza-oss/vodka"
         },
         {
           "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 15374,
+          "value": 16008,
           "url": "https://github.com/the-shop/mitnc"
         }
       ]
@@ -124,7 +124,7 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-21T06:46:41Z",
+      "fetchedAt": "2026-12-21T08:06:51Z",
       "error": null,
       "highlights": [
         {
