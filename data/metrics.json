@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T08:06:52Z",
+  "generatedAt": "2026-12-22T07:15:31Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-21T08:06:50Z",
+      "fetchedAt": "2026-12-22T07:15:30Z",
       "error": null,
       "highlights": [
         {
-          "text": "I got a live feed of everyone's Gemini chat titles",
-          "value": 699,
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+          "text": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "value": 156,
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
         },
         {
-          "text": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-          "value": 160,
-          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+          "text": "\"I can't give you that tokenizer\"",
+          "value": 1712,
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
         },
         {
-          "text": "Ask HN: What are your predictions for 2027?",
-          "value": 525,
-          "url": "https://news.ycombinator.com/item?id=50977627"
+          "text": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "value": 454,
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
         },
         {
-          "text": "Anthropic to block Claude from being used to pretrain new AI models",
-          "value": 479,
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+          "text": "Kimi K3.2 Flash",
+          "value": 456,
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
         },
         {
-          "text": "Mistral 5 Architecture Notes",
-          "value": 431,
-          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+          "text": "Opus 5.6 and Sonnet 5.6",
+          "value": 1134,
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         },
         {
-          "text": "It took me 13 years to build a successor to Excel VBA",
-          "value": 76,
-          "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
+          "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "value": 329,
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
         },
         {
-          "text": "Unexpected goal drift during use of an internal model",
-          "value": 232,
-          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+          "text": "Upload your agent logs to accelerate open-source LLM research",
+          "value": 647,
+          "url": "https://commontraces.org/"
         },
         {
-          "text": "Rocq4All: A certified kernel for Lean and Rocq",
-          "value": 21,
-          "url": "https://galilei.com/research/who-specs-the-provers/"
+          "text": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "value": 268,
+          "url": "https://news.ycombinator.com/item?id=51000903"
         },
         {
-          "text": "The rise and fall of hallucinated citations",
-          "value": 58,
-          "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/"
+          "text": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+          "value": 91,
+          "url": "https://sparcero.com/apis/eu-uk-exchanges/"
         },
         {
-          "text": "MIT IAP 2027",
-          "value": 41,
-          "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/"
+          "text": "Pi Roam",
+          "value": 781,
+          "url": "https://pi.dev/roam"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-21T08:06:51Z",
+      "fetchedAt": "2026-12-22T07:15:30Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 37051,
+          "value": 39022,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 34526,
+          "value": 35489,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 27195,
+          "value": 30371,
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-          "value": 21924,
+          "value": 23301,
           "url": "https://github.com/Koimsurai/Arke"
         },
         {
-          "text": "ersinkoc/phonebox: Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC sta",
-          "value": 18759,
-          "url": "https://github.com/ersinkoc/phonebox"
+          "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "value": 20422,
+          "url": "https://github.com/the-shop/mitnc"
         },
         {
           "text": "tiann/iDroid: Open an app. You're in iOS.",
-          "value": 17892,
+          "value": 18413,
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 17788,
+          "value": 17943,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
-          "text": "gelenmedya/rustyfiles: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Ex",
-          "value": 17152,
-          "url": "https://github.com/gelenmedya/rustyfiles"
-        },
-        {
           "text": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-          "value": 16410,
+          "value": 17447,
           "url": "https://github.com/skuza-oss/vodka"
         },
         {
-          "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 16008,
-          "url": "https://github.com/the-shop/mitnc"
+          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+          "value": 14620,
+          "url": "https://github.com/rokartur/rscode"
+        },
+        {
+          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
+          "value": 14113,
+          "url": "https://github.com/microsoft/FreeHand"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-21T08:06:51Z",
+      "fetchedAt": "2026-12-22T07:15:31Z",
       "error": null,
       "highlights": [
         {
           "text": "Avengers: Doomsday",
-          "value": 1142950,
+          "value": 879746,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
+          "text": "Frankie Valli",
+          "value": 633832,
+          "url": "https://en.wikipedia.org/wiki/Frankie_Valli"
+        },
+        {
+          "text": "Lance Henriksen",
+          "value": 323468,
+          "url": "https://en.wikipedia.org/wiki/Lance_Henriksen"
+        },
+        {
           "text": "Dune: Part Three",
-          "value": 329988,
+          "value": 299921,
           "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
         },
         {
-          "text": "Going postal",
-          "value": 249437,
-          "url": "https://en.wikipedia.org/wiki/Going_postal"
+          "text": "Deaths in 2026",
+          "value": 161807,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
           "text": "Avengers: Secret Wars",
-          "value": 215420,
+          "value": 146937,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
         },
         {
           "text": "Killing of JonBenét Ramsey",
-          "value": 172326,
+          "value": 132081,
           "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
         },
         {
-          "text": ".xxx",
-          "value": 172127,
-          "url": "https://en.wikipedia.org/wiki/.xxx"
-        },
-        {
-          "text": "Luigi Mangione",
-          "value": 146952,
-          "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
-        },
-        {
-          "text": "Deaths in 2026",
-          "value": 131531,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-        },
-        {
-          "text": "Tabby Stoecker",
-          "value": 114911,
-          "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker"
-        },
-        {
           "text": "XXXX (beer)",
-          "value": 109111,
+          "value": 111495,
           "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+        },
+        {
+          "text": "Nick Cannon",
+          "value": 109476,
+          "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+        },
+        {
+          "text": ".xxx",
+          "value": 109080,
+          "url": "https://en.wikipedia.org/wiki/.xxx"
         }
       ]
     }
