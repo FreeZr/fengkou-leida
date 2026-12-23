@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:15:31Z",
+  "generatedAt": "2026-12-23T06:51:01Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-22T07:15:30Z",
+      "fetchedAt": "2026-12-23T06:50:59Z",
       "error": null,
       "highlights": [
         {
-          "text": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-          "value": 156,
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+          "text": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+          "value": 93,
+          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
         },
         {
-          "text": "\"I can't give you that tokenizer\"",
-          "value": 1712,
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+          "text": "Starship Caught",
+          "value": 1354,
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
         },
         {
-          "text": "DeepSeek prices may be causing Anthropic to influence government regulations",
-          "value": 454,
-          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+          "text": "Tell HN: Upvote interesting stories on /newest",
+          "value": 706,
+          "url": "https://news.ycombinator.com/item?id=51008888"
         },
         {
-          "text": "Kimi K3.2 Flash",
-          "value": 456,
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+          "text": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "value": 1439,
+          "url": "https://mistral.ai/news/mistral-discovery/"
         },
         {
-          "text": "Opus 5.6 and Sonnet 5.6",
-          "value": 1134,
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          "text": "OpenRouter Introduces \"Verified ZDR\"",
+          "value": 437,
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
         },
         {
-          "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "value": 329,
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+          "text": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "value": 378,
+          "url": "https://news.ycombinator.com/item?id=51016411"
         },
         {
-          "text": "Upload your agent logs to accelerate open-source LLM research",
-          "value": 647,
-          "url": "https://commontraces.org/"
+          "text": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "value": 247,
+          "url": "https://mistral.ai/pricing/"
         },
         {
-          "text": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-          "value": 268,
-          "url": "https://news.ycombinator.com/item?id=51000903"
+          "text": "New York governor vetoes threat to the open web",
+          "value": 408,
+          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
         },
         {
-          "text": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-          "value": 91,
-          "url": "https://sparcero.com/apis/eu-uk-exchanges/"
+          "text": "We're probably looking at the end of running \"stable versions\"",
+          "value": 47,
+          "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore"
         },
         {
-          "text": "Pi Roam",
-          "value": 781,
-          "url": "https://pi.dev/roam"
+          "text": "Clint Eastwood has died",
+          "value": 519,
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-22T07:15:30Z",
+      "fetchedAt": "2026-12-23T06:51:00Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 39022,
+          "value": 40639,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 35489,
+          "value": 36329,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 30371,
+          "value": 31792,
           "url": "https://github.com/anthropics/rattle"
         },
         {
-          "text": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-          "value": 23301,
-          "url": "https://github.com/Koimsurai/Arke"
-        },
-        {
           "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 20422,
+          "value": 22507,
           "url": "https://github.com/the-shop/mitnc"
         },
         {
-          "text": "tiann/iDroid: Open an app. You're in iOS.",
-          "value": 18413,
+          "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+          "value": 19286,
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 17943,
+          "value": 18094,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
-          "text": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-          "value": 17447,
-          "url": "https://github.com/skuza-oss/vodka"
-        },
-        {
           "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 14620,
+          "value": 15077,
           "url": "https://github.com/rokartur/rscode"
         },
         {
           "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
-          "value": 14113,
+          "value": 14267,
           "url": "https://github.com/microsoft/FreeHand"
+        },
+        {
+          "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+          "value": 13711,
+          "url": "https://github.com/LewisOrton/tailremote"
+        },
+        {
+          "text": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "value": 11424,
+          "url": "https://github.com/gary23w/f-ck_data_brokers"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-22T07:15:31Z",
+      "fetchedAt": "2026-12-23T06:51:01Z",
       "error": null,
       "highlights": [
         {
           "text": "Avengers: Doomsday",
-          "value": 879746,
+          "value": 723906,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
-          "text": "Frankie Valli",
-          "value": 633832,
-          "url": "https://en.wikipedia.org/wiki/Frankie_Valli"
-        },
-        {
-          "text": "Lance Henriksen",
-          "value": 323468,
-          "url": "https://en.wikipedia.org/wiki/Lance_Henriksen"
+          "text": "Tommy DeVito (American football)",
+          "value": 241253,
+          "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
         },
         {
           "text": "Dune: Part Three",
-          "value": 299921,
+          "value": 230553,
           "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
         },
         {
+          "text": ".xxx",
+          "value": 203577,
+          "url": "https://en.wikipedia.org/wiki/.xxx"
+        },
+        {
+          "text": "Frankie Valli",
+          "value": 186284,
+          "url": "https://en.wikipedia.org/wiki/Frankie_Valli"
+        },
+        {
+          "text": "The Legend of Zelda (film)",
+          "value": 183252,
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)"
+        },
+        {
+          "text": "Richard Portnow",
+          "value": 158334,
+          "url": "https://en.wikipedia.org/wiki/Richard_Portnow"
+        },
+        {
           "text": "Deaths in 2026",
-          "value": 161807,
+          "value": 146975,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "Avengers: Secret Wars",
-          "value": 146937,
-          "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
-        },
-        {
-          "text": "Killing of JonBenét Ramsey",
-          "value": 132081,
-          "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
+          "text": "XXX: Return of Xander Cage",
+          "value": 138081,
+          "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage"
         },
         {
           "text": "XXXX (beer)",
-          "value": 111495,
+          "value": 121973,
           "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
-        },
-        {
-          "text": "Nick Cannon",
-          "value": 109476,
-          "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
-        },
-        {
-          "text": ".xxx",
-          "value": 109080,
-          "url": "https://en.wikipedia.org/wiki/.xxx"
         }
       ]
     }
