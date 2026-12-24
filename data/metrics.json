@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:51:01Z",
+  "generatedAt": "2026-12-24T06:58:51Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-23T06:50:59Z",
+      "fetchedAt": "2026-12-24T06:58:50Z",
       "error": null,
       "highlights": [
         {
-          "text": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-          "value": 93,
-          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+          "text": "Shellvetica",
+          "value": 1036,
+          "url": "https://eieio.games/shellvetica/"
         },
         {
-          "text": "Starship Caught",
-          "value": 1354,
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+          "text": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "value": 28,
+          "url": "https://www.fermionresearch.com/research/neutrino-2/"
         },
         {
-          "text": "Tell HN: Upvote interesting stories on /newest",
-          "value": 706,
-          "url": "https://news.ycombinator.com/item?id=51008888"
+          "text": "We are entering the software singularity",
+          "value": 611,
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
         },
         {
-          "text": "Mistral Discovery: Frontier AI in the hands of scientists",
-          "value": 1439,
-          "url": "https://mistral.ai/news/mistral-discovery/"
+          "text": "The PalmPilot was a software wonderland–no app store required",
+          "value": 100,
+          "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
         },
         {
-          "text": "OpenRouter Introduces \"Verified ZDR\"",
-          "value": 437,
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+          "text": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "value": 255,
+          "url": "https://devin.ai/blog/neon-vs-opus"
         },
         {
-          "text": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "value": 378,
-          "url": "https://news.ycombinator.com/item?id=51016411"
+          "text": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "value": 388,
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
         },
         {
-          "text": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "value": 247,
-          "url": "https://mistral.ai/pricing/"
+          "text": "ChromaType: Syntax Highlighting Baked into the Font",
+          "value": 27,
+          "url": "https://paulirish.github.io/chromatype/"
         },
         {
-          "text": "New York governor vetoes threat to the open web",
-          "value": 408,
-          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+          "text": "A sonnet for another machine",
+          "value": 327,
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
         },
         {
-          "text": "We're probably looking at the end of running \"stable versions\"",
-          "value": 47,
-          "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore"
+          "text": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "value": 406,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
         },
         {
-          "text": "Clint Eastwood has died",
-          "value": 519,
-          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+          "text": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+          "value": 180,
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-23T06:51:00Z",
+      "fetchedAt": "2026-12-24T06:58:51Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 40639,
+          "value": 41959,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 36329,
+          "value": 37043,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 31792,
+          "value": 32590,
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 22507,
+          "value": 23679,
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 19286,
+          "value": 20163,
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 18094,
+          "value": 18199,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 15077,
+          "value": 15617,
           "url": "https://github.com/rokartur/rscode"
         },
         {
-          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
-          "value": 14267,
-          "url": "https://github.com/microsoft/FreeHand"
-        },
-        {
           "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 13711,
+          "value": 15506,
           "url": "https://github.com/LewisOrton/tailremote"
         },
         {
-          "text": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-          "value": 11424,
-          "url": "https://github.com/gary23w/f-ck_data_brokers"
+          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
+          "value": 14448,
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        {
+          "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+          "value": 11957,
+          "url": "https://github.com/HuhDept/WinRust"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-23T06:51:01Z",
+      "fetchedAt": "2026-12-24T06:58:51Z",
       "error": null,
       "highlights": [
         {
+          "text": "Clint Eastwood",
+          "value": 4144898,
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+        },
+        {
+          "text": "Clint Eastwood filmography",
+          "value": 643320,
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+        },
+        {
           "text": "Avengers: Doomsday",
-          "value": 723906,
+          "value": 597796,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
-          "text": "Tommy DeVito (American football)",
-          "value": 241253,
-          "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
-        },
-        {
-          "text": "Dune: Part Three",
-          "value": 230553,
-          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
-        },
-        {
           "text": ".xxx",
-          "value": 203577,
+          "value": 399988,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "Frankie Valli",
-          "value": 186284,
-          "url": "https://en.wikipedia.org/wiki/Frankie_Valli"
+          "text": "Scott Eastwood",
+          "value": 350912,
+          "url": "https://en.wikipedia.org/wiki/Scott_Eastwood"
         },
         {
-          "text": "The Legend of Zelda (film)",
-          "value": 183252,
-          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)"
+          "text": "Sondra Locke",
+          "value": 349810,
+          "url": "https://en.wikipedia.org/wiki/Sondra_Locke"
         },
         {
-          "text": "Richard Portnow",
-          "value": 158334,
-          "url": "https://en.wikipedia.org/wiki/Richard_Portnow"
+          "text": "Personal life of Clint Eastwood",
+          "value": 286401,
+          "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood"
         },
         {
-          "text": "Deaths in 2026",
-          "value": 146975,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+          "text": "Francesca Eastwood",
+          "value": 228492,
+          "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood"
         },
         {
-          "text": "XXX: Return of Xander Cage",
-          "value": 138081,
-          "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage"
+          "text": "Frances Fisher",
+          "value": 225857,
+          "url": "https://en.wikipedia.org/wiki/Frances_Fisher"
         },
         {
-          "text": "XXXX (beer)",
-          "value": 121973,
-          "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+          "text": "Kyle Eastwood",
+          "value": 203809,
+          "url": "https://en.wikipedia.org/wiki/Kyle_Eastwood"
         }
       ]
     }
