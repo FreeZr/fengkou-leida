@@ -1,181 +1,130 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T06:58:51Z",
+  "generatedAt": "2026-12-25T07:19:36Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-24T06:58:50Z",
+      "fetchedAt": "2026-12-25T07:19:24Z",
       "error": null,
       "highlights": [
         {
-          "text": "Shellvetica",
-          "value": 1036,
-          "url": "https://eieio.games/shellvetica/"
+          "text": "Open-source AI backers are organizing for a Washington fight",
+          "value": 1405,
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
         },
         {
-          "text": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-          "value": 28,
-          "url": "https://www.fermionresearch.com/research/neutrino-2/"
+          "text": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "value": 224,
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
         },
         {
-          "text": "We are entering the software singularity",
-          "value": 611,
-          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+          "text": "What's New in Ruby 4.1",
+          "value": 109,
+          "url": "https://nithinbekal.com/posts/ruby-4-1/"
         },
         {
-          "text": "The PalmPilot was a software wonderland–no app store required",
-          "value": 100,
-          "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
+          "text": "Getting Started with Open Models",
+          "value": 944,
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
         },
         {
-          "text": "Neon vs. Opus: we measured what benchmarks can't tell you",
-          "value": 255,
-          "url": "https://devin.ai/blog/neon-vs-opus"
+          "text": "Backdoor in upstream anacron since Dec 2025",
+          "value": 476,
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
         },
         {
-          "text": "Opus 5.6 passes Opus 5.5 as most condescending model",
-          "value": 388,
-          "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+          "text": "Zerotier Data Security Incident",
+          "value": 78,
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
         },
         {
-          "text": "ChromaType: Syntax Highlighting Baked into the Font",
-          "value": 27,
-          "url": "https://paulirish.github.io/chromatype/"
+          "text": "CollectWise (YC F24) Is Hiring",
+          "value": 1,
+          "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure"
         },
         {
-          "text": "A sonnet for another machine",
-          "value": 327,
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+          "text": "A full 0-click AirDrop chain from a TLS bug",
+          "value": 253,
+          "url": "https://calif.io/research/airdrop"
         },
         {
-          "text": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "value": 406,
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+          "text": "Tell HN: Merry Christmas",
+          "value": 1196,
+          "url": "https://news.ycombinator.com/item?id=51039205"
         },
         {
-          "text": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-          "value": 180,
-          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
+          "text": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "value": 479,
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
         }
       ]
     },
     {
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
-      "status": "ok",
-      "fetchedAt": "2026-12-24T06:58:51Z",
-      "error": null,
-      "highlights": [
-        {
-          "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 41959,
-          "url": "https://github.com/walidboulanouar/freefall"
-        },
-        {
-          "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 37043,
-          "url": "https://github.com/wrong-nebula/sculta"
-        },
-        {
-          "text": "anthropics/rattle:",
-          "value": 32590,
-          "url": "https://github.com/anthropics/rattle"
-        },
-        {
-          "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 23679,
-          "url": "https://github.com/the-shop/mitnc"
-        },
-        {
-          "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 20163,
-          "url": "https://github.com/tiann/iDroid"
-        },
-        {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 18199,
-          "url": "https://github.com/erkamyaman/rust-anything"
-        },
-        {
-          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 15617,
-          "url": "https://github.com/rokartur/rscode"
-        },
-        {
-          "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 15506,
-          "url": "https://github.com/LewisOrton/tailremote"
-        },
-        {
-          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
-          "value": 14448,
-          "url": "https://github.com/microsoft/FreeHand"
-        },
-        {
-          "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-          "value": 11957,
-          "url": "https://github.com/HuhDept/WinRust"
-        }
-      ]
+      "status": "error",
+      "fetchedAt": "2026-12-25T07:19:25Z",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout",
+      "highlights": []
     },
     {
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-24T06:58:51Z",
+      "fetchedAt": "2026-12-25T07:19:36Z",
       "error": null,
       "highlights": [
         {
           "text": "Clint Eastwood",
-          "value": 4144898,
+          "value": 892220,
           "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
         },
         {
-          "text": "Clint Eastwood filmography",
-          "value": 643320,
-          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
-        },
-        {
-          "text": "Avengers: Doomsday",
-          "value": 597796,
-          "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-        },
-        {
           "text": ".xxx",
-          "value": 399988,
+          "value": 545218,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "Scott Eastwood",
-          "value": 350912,
-          "url": "https://en.wikipedia.org/wiki/Scott_Eastwood"
+          "text": "King (2026 film)",
+          "value": 536651,
+          "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
         },
         {
-          "text": "Sondra Locke",
-          "value": 349810,
-          "url": "https://en.wikipedia.org/wiki/Sondra_Locke"
+          "text": "Avengers: Doomsday",
+          "value": 501149,
+          "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
-          "text": "Personal life of Clint Eastwood",
-          "value": 286401,
-          "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood"
+          "text": "The Further Mis-Adventures of Cliff Booth",
+          "value": 207045,
+          "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
         },
         {
-          "text": "Francesca Eastwood",
-          "value": 228492,
-          "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood"
+          "text": "XXX: Return of Xander Cage",
+          "value": 190144,
+          "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage"
         },
         {
-          "text": "Frances Fisher",
-          "value": 225857,
-          "url": "https://en.wikipedia.org/wiki/Frances_Fisher"
+          "text": "Clint Eastwood filmography",
+          "value": 188140,
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
         },
         {
-          "text": "Kyle Eastwood",
-          "value": 203809,
-          "url": "https://en.wikipedia.org/wiki/Kyle_Eastwood"
+          "text": "Werwulf",
+          "value": 179375,
+          "url": "https://en.wikipedia.org/wiki/Werwulf"
+        },
+        {
+          "text": "Dune: Part Three",
+          "value": 166360,
+          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+        },
+        {
+          "text": "Deaths in 2026",
+          "value": 149494,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         }
       ]
     }
