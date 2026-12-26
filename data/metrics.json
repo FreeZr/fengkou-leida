@@ -1,130 +1,181 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T07:19:36Z",
+  "generatedAt": "2026-12-26T06:56:16Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-25T07:19:24Z",
+      "fetchedAt": "2026-12-26T06:56:14Z",
       "error": null,
       "highlights": [
         {
-          "text": "Open-source AI backers are organizing for a Washington fight",
-          "value": 1405,
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+          "text": "Freenet 1.0",
+          "value": 950,
+          "url": "https://freenet.org/about/news/freenet-1-0/"
         },
         {
-          "text": "Opus had silently removed full protein sequences from our mutation SFT data",
-          "value": 224,
-          "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+          "text": "Ask HN: What fiction books have you been reading in 2026?",
+          "value": 316,
+          "url": "https://news.ycombinator.com/item?id=51053147"
         },
         {
-          "text": "What's New in Ruby 4.1",
-          "value": 109,
-          "url": "https://nithinbekal.com/posts/ruby-4-1/"
+          "text": "End of an Era",
+          "value": 249,
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
         },
         {
-          "text": "Getting Started with Open Models",
-          "value": 944,
-          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+          "text": "Thin NbP wires outperform copper in computer chips",
+          "value": 55,
+          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
         },
         {
-          "text": "Backdoor in upstream anacron since Dec 2025",
-          "value": 476,
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+          "text": "Inference Cooperative",
+          "value": 340,
+          "url": "https://docs.inference.coop/"
         },
         {
-          "text": "Zerotier Data Security Incident",
-          "value": 78,
-          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+          "text": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+          "value": 162,
+          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
         },
         {
-          "text": "CollectWise (YC F24) Is Hiring",
-          "value": 1,
-          "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure"
+          "text": "150 Years of the Telephone",
+          "value": 83,
+          "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
         },
         {
-          "text": "A full 0-click AirDrop chain from a TLS bug",
-          "value": 253,
-          "url": "https://calif.io/research/airdrop"
+          "text": "FTLC is a _fast_ C and C++ compiler",
+          "value": 28,
+          "url": "https://github.com/rysana-os/ftlc"
         },
         {
-          "text": "Tell HN: Merry Christmas",
-          "value": 1196,
-          "url": "https://news.ycombinator.com/item?id=51039205"
+          "text": "In-browser STM32 bare metal Arduino-like IDE",
+          "value": 31,
+          "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/"
         },
         {
-          "text": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-          "value": 479,
-          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+          "text": "A proposal for a new KDE design system",
+          "value": 160,
+          "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
         }
       ]
     },
     {
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
-      "status": "error",
-      "fetchedAt": "2026-12-25T07:19:25Z",
-      "error": "HTTPError: HTTP Error 504: Gateway Timeout",
-      "highlights": []
+      "status": "ok",
+      "fetchedAt": "2026-12-26T06:56:15Z",
+      "error": null,
+      "highlights": [
+        {
+          "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "value": 43845,
+          "url": "https://github.com/walidboulanouar/freefall"
+        },
+        {
+          "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "value": 38740,
+          "url": "https://github.com/wrong-nebula/sculta"
+        },
+        {
+          "text": "anthropics/rattle:",
+          "value": 33322,
+          "url": "https://github.com/anthropics/rattle"
+        },
+        {
+          "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "value": 24843,
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+          "value": 21215,
+          "url": "https://github.com/tiann/iDroid"
+        },
+        {
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 18393,
+          "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
+          "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+          "value": 16875,
+          "url": "https://github.com/LewisOrton/tailremote"
+        },
+        {
+          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+          "value": 16205,
+          "url": "https://github.com/rokartur/rscode"
+        },
+        {
+          "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+          "value": 15184,
+          "url": "https://github.com/HuhDept/WinRust"
+        },
+        {
+          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
+          "value": 14707,
+          "url": "https://github.com/microsoft/FreeHand"
+        }
+      ]
     },
     {
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-25T07:19:36Z",
+      "fetchedAt": "2026-12-26T06:56:16Z",
       "error": null,
       "highlights": [
         {
-          "text": "Clint Eastwood",
-          "value": 892220,
-          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
-        },
-        {
-          "text": ".xxx",
-          "value": 545218,
-          "url": "https://en.wikipedia.org/wiki/.xxx"
-        },
-        {
           "text": "King (2026 film)",
-          "value": 536651,
+          "value": 617898,
           "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
         },
         {
+          "text": "Harry Potter (TV series)",
+          "value": 446017,
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+        },
+        {
           "text": "Avengers: Doomsday",
-          "value": 501149,
+          "value": 432678,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
-          "text": "The Further Mis-Adventures of Cliff Booth",
-          "value": 207045,
-          "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+          "text": ".xxx",
+          "value": 387504,
+          "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "XXX: Return of Xander Cage",
-          "value": 190144,
-          "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage"
+          "text": "Clint Eastwood",
+          "value": 386300,
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
         },
         {
-          "text": "Clint Eastwood filmography",
-          "value": 188140,
-          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+          "text": "Saturday night special",
+          "value": 345976,
+          "url": "https://en.wikipedia.org/wiki/Saturday_night_special"
         },
         {
           "text": "Werwulf",
-          "value": 179375,
+          "value": 333235,
           "url": "https://en.wikipedia.org/wiki/Werwulf"
         },
         {
-          "text": "Dune: Part Three",
-          "value": 166360,
-          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+          "text": "Cédric Doumbé",
+          "value": 308034,
+          "url": "https://en.wikipedia.org/wiki/Cédric_Doumbé"
         },
         {
-          "text": "Deaths in 2026",
-          "value": 149494,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+          "text": "The Further Mis-Adventures of Cliff Booth",
+          "value": 177509,
+          "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+        },
+        {
+          "text": "George Michael",
+          "value": 160512,
+          "url": "https://en.wikipedia.org/wiki/George_Michael"
         }
       ]
     }
