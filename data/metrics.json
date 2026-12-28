@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T06:47:58Z",
+  "generatedAt": "2026-12-28T07:40:12Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-27T06:47:56Z",
+      "fetchedAt": "2026-12-28T07:40:10Z",
       "error": null,
       "highlights": [
         {
-          "text": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "value": 944,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+          "text": "Writing Leads to Thinking",
+          "value": 239,
+          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
         },
         {
-          "text": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "text": "M4 Max on Linux: up to 2.8× the battery life",
+          "value": 411,
+          "url": "https://axxzywastaken.github.io/aurora-feed/"
+        },
+        {
+          "text": "Pulling up the ladder, locking down the future",
+          "value": 1374,
+          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+        },
+        {
+          "text": "University of Arizona Systems Down After Cybersecurity Incident",
+          "value": 69,
+          "url": "https://it.arizona.edu/incident"
+        },
+        {
+          "text": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "value": 1025,
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+        },
+        {
+          "text": "FM Radio Cartridge for Game Boy",
           "value": 54,
-          "url": "https://osaidefense.org/"
+          "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
         },
         {
-          "text": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-          "value": 176,
-          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+          "text": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "value": 130,
+          "url": "https://status.ansible.community"
         },
         {
-          "text": "Revisiting Windows NT circa April 1991",
-          "value": 21,
-          "url": "https://www.pcjs.org/blog/2026/12/21/"
+          "text": "Ask HN: What are you building in your Christmas holidays?",
+          "value": 95,
+          "url": "https://news.ycombinator.com/item?id=51080177"
         },
         {
-          "text": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-          "value": 26,
-          "url": "https://tianxingwu.github.io/pages/WorldFlow/"
+          "text": "AI in 2050: Three obsessions and a utopia",
+          "value": 113,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
         },
         {
-          "text": "Dither is a programming language for creative coding",
-          "value": 43,
-          "url": "https://dither-lang.netlify.app/"
-        },
-        {
-          "text": "Tell HN: Everyone is building something and no one is using anything",
-          "value": 1574,
-          "url": "https://news.ycombinator.com/item?id=51061881"
-        },
-        {
-          "text": "Parrot – Find tests that pass without testing anything",
-          "value": 19,
-          "url": "https://github.com/ghassan-gaidi/parrot"
-        },
-        {
-          "text": "UK Pirate Radio – Archive of British pirate radio stations",
-          "value": 170,
-          "url": "https://ukpirateradio.co.uk/"
-        },
-        {
-          "text": "Show HN: An ESP32 Car Gauge",
-          "value": 45,
-          "url": "https://github.com/zhengnanli/round-gauge"
+          "text": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "value": 547,
+          "url": "http://chunkofcoal.com/posts/gpu-json/"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-27T06:47:58Z",
+      "fetchedAt": "2026-12-28T07:40:11Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 44780,
+          "value": 45685,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 39749,
+          "value": 40737,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 33611,
+          "value": 33921,
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 25278,
+          "value": 25641,
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 21735,
+          "value": 22256,
           "url": "https://github.com/tiann/iDroid"
         },
         {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 18500,
-          "url": "https://github.com/erkamyaman/rust-anything"
-        },
-        {
           "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 17767,
+          "value": 18882,
           "url": "https://github.com/LewisOrton/tailremote"
         },
         {
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 18592,
+          "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
           "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-          "value": 16641,
+          "value": 18314,
           "url": "https://github.com/HuhDept/WinRust"
         },
         {
-          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 16379,
-          "url": "https://github.com/rokartur/rscode"
+          "text": "anomalyco/blood: A stupidly fast language for building anything.",
+          "value": 17516,
+          "url": "https://github.com/anomalyco/blood"
         },
         {
-          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
-          "value": 14825,
-          "url": "https://github.com/microsoft/FreeHand"
+          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+          "value": 16597,
+          "url": "https://github.com/rokartur/rscode"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-27T06:47:58Z",
+      "fetchedAt": "2026-12-28T07:40:12Z",
       "error": null,
       "highlights": [
         {
-          "text": "King (2026 film)",
-          "value": 539928,
-          "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
-        },
-        {
-          "text": "Harry Potter (TV series)",
-          "value": 534810,
-          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
-        },
-        {
           "text": ".xxx",
-          "value": 449336,
+          "value": 525713,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
+          "text": "King (2026 film)",
+          "value": 461954,
+          "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+        },
+        {
           "text": "Avengers: Doomsday",
-          "value": 438750,
+          "value": 438901,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
+          "text": "Harry Potter (TV series)",
+          "value": 382687,
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+        },
+        {
           "text": "Werwulf",
-          "value": 423713,
+          "value": 320848,
           "url": "https://en.wikipedia.org/wiki/Werwulf"
         },
         {
           "text": "Clint Eastwood",
-          "value": 258215,
+          "value": 200954,
           "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
         },
         {
           "text": "The Further Mis-Adventures of Cliff Booth",
-          "value": 186628,
+          "value": 185452,
           "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
         },
         {
-          "text": "Bel Powley",
-          "value": 164862,
-          "url": "https://en.wikipedia.org/wiki/Bel_Powley"
-        },
-        {
           "text": "Dune: Part Three",
-          "value": 160919,
+          "value": 177691,
           "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
         },
         {
-          "text": "Boxing Day",
-          "value": 159207,
-          "url": "https://en.wikipedia.org/wiki/Boxing_Day"
+          "text": "Aakasamlo Oka Tara",
+          "value": 160797,
+          "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+        },
+        {
+          "text": "Irandu Vaanam",
+          "value": 140748,
+          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
         }
       ]
     }
