@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T07:40:12Z",
+  "generatedAt": "2026-12-28T09:02:56Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-28T07:40:10Z",
+      "fetchedAt": "2026-12-28T09:02:55Z",
       "error": null,
       "highlights": [
         {
           "text": "Writing Leads to Thinking",
-          "value": 239,
+          "value": 332,
           "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
         },
         {
           "text": "M4 Max on Linux: up to 2.8× the battery life",
-          "value": 411,
+          "value": 471,
           "url": "https://axxzywastaken.github.io/aurora-feed/"
         },
         {
+          "text": "I'm Exhausted",
+          "value": 89,
+          "url": "https://news.ycombinator.com/item?id=51083345"
+        },
+        {
           "text": "Pulling up the ladder, locking down the future",
-          "value": 1374,
+          "value": 1434,
           "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
         },
         {
           "text": "University of Arizona Systems Down After Cybersecurity Incident",
-          "value": 69,
+          "value": 90,
           "url": "https://it.arizona.edu/incident"
         },
         {
           "text": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "value": 1025,
+          "value": 1276,
           "url": "https://twitter.com/addyosmani/status/2137276318526148657"
         },
         {
-          "text": "FM Radio Cartridge for Game Boy",
-          "value": 54,
-          "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
-        },
-        {
           "text": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-          "value": 130,
+          "value": 146,
           "url": "https://status.ansible.community"
         },
         {
+          "text": "Joining Thinking Machines",
+          "value": 4,
+          "url": "https://www.andyrdt.com/posts/joining-thinking-machines"
+        },
+        {
           "text": "Ask HN: What are you building in your Christmas holidays?",
-          "value": 95,
+          "value": 113,
           "url": "https://news.ycombinator.com/item?id=51080177"
         },
         {
-          "text": "AI in 2050: Three obsessions and a utopia",
-          "value": 113,
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
-        },
-        {
-          "text": "JSON Huang: an algorithm for parsing JSON on GPUs",
-          "value": 547,
-          "url": "http://chunkofcoal.com/posts/gpu-json/"
+          "text": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+          "value": 29,
+          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-28T07:40:11Z",
+      "fetchedAt": "2026-12-28T09:02:56Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 45685,
+          "value": 45750,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 40737,
+          "value": 40798,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 33921,
+          "value": 33940,
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 25641,
+          "value": 25670,
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 22256,
+          "value": 22319,
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 18882,
+          "value": 18956,
           "url": "https://github.com/LewisOrton/tailremote"
         },
         {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 18592,
+          "value": 18598,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-          "value": 18314,
+          "value": 18407,
           "url": "https://github.com/HuhDept/WinRust"
         },
         {
           "text": "anomalyco/blood: A stupidly fast language for building anything.",
-          "value": 17516,
+          "value": 17749,
           "url": "https://github.com/anomalyco/blood"
         },
         {
           "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 16597,
+          "value": 16613,
           "url": "https://github.com/rokartur/rscode"
         }
       ]
@@ -124,7 +124,7 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-28T07:40:12Z",
+      "fetchedAt": "2026-12-28T09:02:56Z",
       "error": null,
       "highlights": [
         {
