@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T09:02:56Z",
+  "generatedAt": "2026-12-29T07:51:45Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-28T09:02:55Z",
+      "fetchedAt": "2026-12-29T07:51:43Z",
       "error": null,
       "highlights": [
         {
-          "text": "Writing Leads to Thinking",
-          "value": 332,
-          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+          "text": "AI Is Making Everything Sound the Same",
+          "value": 104,
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
         },
         {
-          "text": "M4 Max on Linux: up to 2.8× the battery life",
-          "value": 471,
-          "url": "https://axxzywastaken.github.io/aurora-feed/"
+          "text": "Removing a fraud prevention test from Claude",
+          "value": 442,
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
         },
         {
-          "text": "I'm Exhausted",
-          "value": 89,
-          "url": "https://news.ycombinator.com/item?id=51083345"
+          "text": "OpenRouter for Uncensored Models",
+          "value": 168,
+          "url": "https://openuncensored.com"
         },
         {
-          "text": "Pulling up the ladder, locking down the future",
-          "value": 1434,
-          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+          "text": "rm -rf /usr (2011)",
+          "value": 52,
+          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
         },
         {
-          "text": "University of Arizona Systems Down After Cybersecurity Incident",
-          "value": 90,
-          "url": "https://it.arizona.edu/incident"
+          "text": "Claymation with Three.js",
+          "value": 791,
+          "url": "https://github.com/fournarin/claymation"
         },
         {
-          "text": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "value": 1276,
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+          "text": "Humane",
+          "value": 181,
+          "url": "https://www.yanirnulman.com/humane"
         },
         {
-          "text": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-          "value": 146,
-          "url": "https://status.ansible.community"
+          "text": "What will enter the public domain in 2027?",
+          "value": 425,
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
         },
         {
-          "text": "Joining Thinking Machines",
-          "value": 4,
-          "url": "https://www.andyrdt.com/posts/joining-thinking-machines"
+          "text": "The Mind of a DeepSeek Engineer",
+          "value": 510,
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
         },
         {
-          "text": "Ask HN: What are you building in your Christmas holidays?",
-          "value": 113,
-          "url": "https://news.ycombinator.com/item?id=51080177"
+          "text": "NetBSD: The operating system that refuses to retire",
+          "value": 62,
+          "url": "https://yespress.io/netbsd"
         },
         {
-          "text": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-          "value": 29,
-          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+          "text": "Major breach of Ansible's official registry",
+          "value": 540,
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-28T09:02:56Z",
+      "fetchedAt": "2026-12-29T07:51:44Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 45750,
+          "value": 46520,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 40798,
+          "value": 41456,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 33940,
+          "value": 34182,
           "url": "https://github.com/anthropics/rattle"
         },
         {
-          "text": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 25670,
+          "text": "the-shop/mitnc: MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions o",
+          "value": 25921,
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 22319,
+          "value": 22902,
           "url": "https://github.com/tiann/iDroid"
         },
         {
-          "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 18956,
-          "url": "https://github.com/LewisOrton/tailremote"
-        },
-        {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 18598,
-          "url": "https://github.com/erkamyaman/rust-anything"
-        },
-        {
-          "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-          "value": 18407,
-          "url": "https://github.com/HuhDept/WinRust"
-        },
-        {
           "text": "anomalyco/blood: A stupidly fast language for building anything.",
-          "value": 17749,
+          "value": 20827,
           "url": "https://github.com/anomalyco/blood"
         },
         {
+          "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+          "value": 19658,
+          "url": "https://github.com/LewisOrton/tailremote"
+        },
+        {
+          "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+          "value": 19579,
+          "url": "https://github.com/HuhDept/WinRust"
+        },
+        {
+          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
+          "value": 18685,
+          "url": "https://github.com/erkamyaman/rust-anything"
+        },
+        {
           "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 16613,
+          "value": 16805,
           "url": "https://github.com/rokartur/rscode"
         }
       ]
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-28T09:02:56Z",
+      "fetchedAt": "2026-12-29T07:51:45Z",
       "error": null,
       "highlights": [
         {
           "text": ".xxx",
-          "value": 525713,
+          "value": 422558,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
-          "text": "King (2026 film)",
-          "value": 461954,
-          "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
-        },
-        {
           "text": "Avengers: Doomsday",
-          "value": 438901,
+          "value": 378763,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
+          "text": "King (2026 film)",
+          "value": 372736,
+          "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+        },
+        {
+          "text": "Cuba",
+          "value": 288592,
+          "url": "https://en.wikipedia.org/wiki/Cuba"
+        },
+        {
           "text": "Harry Potter (TV series)",
-          "value": 382687,
+          "value": 280379,
           "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
         },
         {
           "text": "Werwulf",
-          "value": 320848,
+          "value": 241953,
           "url": "https://en.wikipedia.org/wiki/Werwulf"
         },
         {
+          "text": "2026 United States attack on Cuba",
+          "value": 239004,
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+        },
+        {
+          "text": "Dune: Part Three",
+          "value": 162465,
+          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+        },
+        {
           "text": "Clint Eastwood",
-          "value": 200954,
+          "value": 158181,
           "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
         },
         {
           "text": "The Further Mis-Adventures of Cliff Booth",
-          "value": 185452,
+          "value": 150658,
           "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
-        },
-        {
-          "text": "Dune: Part Three",
-          "value": 177691,
-          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
-        },
-        {
-          "text": "Aakasamlo Oka Tara",
-          "value": 160797,
-          "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
-        },
-        {
-          "text": "Irandu Vaanam",
-          "value": 140748,
-          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
         }
       ]
     }
