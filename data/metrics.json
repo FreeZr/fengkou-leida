@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:51:45Z",
+  "generatedAt": "2026-12-30T07:34:25Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-29T07:51:43Z",
+      "fetchedAt": "2026-12-30T07:34:22Z",
       "error": null,
       "highlights": [
         {
-          "text": "AI Is Making Everything Sound the Same",
-          "value": 104,
-          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
+          "text": "A 26-year-old glibc bug that gives you root without a password",
+          "value": 1022,
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
         },
         {
-          "text": "Removing a fraud prevention test from Claude",
-          "value": 442,
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+          "text": "France's National Assembly website defaced",
+          "value": 120,
+          "url": "https://www.assemblee-nationale.fr/"
         },
         {
-          "text": "OpenRouter for Uncensored Models",
-          "value": 168,
-          "url": "https://openuncensored.com"
+          "text": "Ask HN: Best short but information dense books?",
+          "value": 507,
+          "url": "https://news.ycombinator.com/item?id=51109767"
         },
         {
-          "text": "rm -rf /usr (2011)",
-          "value": 52,
-          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
+          "text": "Beating Neural Nets with Code",
+          "value": 25,
+          "url": "https://trinkle23897.github.io/beating-neural-nets/"
         },
         {
-          "text": "Claymation with Three.js",
-          "value": 791,
-          "url": "https://github.com/fournarin/claymation"
+          "text": "Happy 17th Birthday to Krebsonsecurity.com",
+          "value": 242,
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
         },
         {
-          "text": "Humane",
-          "value": 181,
-          "url": "https://www.yanirnulman.com/humane"
+          "text": "Europe's Electricity, Live",
+          "value": 674,
+          "url": "https://380kv.eu/"
         },
         {
-          "text": "What will enter the public domain in 2027?",
-          "value": 425,
-          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+          "text": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "value": 216,
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
         },
         {
-          "text": "The Mind of a DeepSeek Engineer",
-          "value": 510,
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+          "text": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "value": 279,
+          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
         },
         {
-          "text": "NetBSD: The operating system that refuses to retire",
-          "value": 62,
-          "url": "https://yespress.io/netbsd"
+          "text": "The next wave of software innovation will come from removing layers",
+          "value": 228,
+          "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
         },
         {
-          "text": "Major breach of Ansible's official registry",
-          "value": 540,
-          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+          "text": "Why is everyone making the same game?",
+          "value": 489,
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
         }
       ]
     },
@@ -65,57 +65,57 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-29T07:51:44Z",
+      "fetchedAt": "2026-12-30T07:34:24Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 46520,
+          "value": 47253,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 41456,
+          "value": 42113,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 34182,
+          "value": 34420,
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "text": "the-shop/mitnc: MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions o",
-          "value": 25921,
+          "value": 26181,
           "url": "https://github.com/the-shop/mitnc"
         },
         {
-          "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 22902,
-          "url": "https://github.com/tiann/iDroid"
-        },
-        {
           "text": "anomalyco/blood: A stupidly fast language for building anything.",
-          "value": 20827,
+          "value": 24835,
           "url": "https://github.com/anomalyco/blood"
         },
         {
-          "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 19658,
-          "url": "https://github.com/LewisOrton/tailremote"
+          "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+          "value": 23627,
+          "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-          "value": 19579,
+          "value": 20399,
           "url": "https://github.com/HuhDept/WinRust"
         },
         {
+          "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+          "value": 20177,
+          "url": "https://github.com/LewisOrton/tailremote"
+        },
+        {
           "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 18685,
+          "value": 18817,
           "url": "https://github.com/erkamyaman/rust-anything"
         },
         {
           "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 16805,
+          "value": 16997,
           "url": "https://github.com/rokartur/rscode"
         }
       ]
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-29T07:51:45Z",
+      "fetchedAt": "2026-12-30T07:34:25Z",
       "error": null,
       "highlights": [
         {
           "text": ".xxx",
-          "value": 422558,
+          "value": 433802,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
           "text": "Avengers: Doomsday",
-          "value": 378763,
+          "value": 332375,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
+          "text": "National Payments Corporation of India",
+          "value": 324263,
+          "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+        },
+        {
           "text": "King (2026 film)",
-          "value": 372736,
+          "value": 310490,
           "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
         },
         {
-          "text": "Cuba",
-          "value": 288592,
-          "url": "https://en.wikipedia.org/wiki/Cuba"
-        },
-        {
-          "text": "Harry Potter (TV series)",
-          "value": 280379,
-          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
-        },
-        {
           "text": "Werwulf",
-          "value": 241953,
+          "value": 205728,
           "url": "https://en.wikipedia.org/wiki/Werwulf"
         },
         {
-          "text": "2026 United States attack on Cuba",
-          "value": 239004,
-          "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+          "text": "Harry Potter (TV series)",
+          "value": 205443,
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
         },
         {
-          "text": "Dune: Part Three",
-          "value": 162465,
-          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+          "text": "Cuba",
+          "value": 177047,
+          "url": "https://en.wikipedia.org/wiki/Cuba"
         },
         {
           "text": "Clint Eastwood",
-          "value": 158181,
+          "value": 164781,
           "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
         },
         {
-          "text": "The Further Mis-Adventures of Cliff Booth",
-          "value": 150658,
-          "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+          "text": "2026 United States attack on Cuba",
+          "value": 159204,
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+        },
+        {
+          "text": "Irandu Vaanam",
+          "value": 157633,
+          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
         }
       ]
     }
