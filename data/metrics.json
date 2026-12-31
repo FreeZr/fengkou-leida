@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T07:34:25Z",
+  "generatedAt": "2026-12-31T07:38:44Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-30T07:34:22Z",
+      "fetchedAt": "2026-12-31T07:38:42Z",
       "error": null,
       "highlights": [
         {
-          "text": "A 26-year-old glibc bug that gives you root without a password",
-          "value": 1022,
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+          "text": "Cryptographic Algorithm Transitions",
+          "value": 518,
+          "url": "https://csrc.nist.gov/projects/crypto-transitions"
         },
         {
-          "text": "France's National Assembly website defaced",
-          "value": 120,
-          "url": "https://www.assemblee-nationale.fr/"
+          "text": "Ladybird is now available for Windows",
+          "value": 1083,
+          "url": "https://ladybird.org/posts/windows-alpha/"
         },
         {
-          "text": "Ask HN: Best short but information dense books?",
-          "value": 507,
-          "url": "https://news.ycombinator.com/item?id=51109767"
+          "text": "How LLMs work, an intuitive and visual guide",
+          "value": 946,
+          "url": "https://www.jonathanlhuang.com/llms/"
         },
         {
-          "text": "Beating Neural Nets with Code",
-          "value": 25,
-          "url": "https://trinkle23897.github.io/beating-neural-nets/"
+          "text": "Computer, Please",
+          "value": 160,
+          "url": "https://computerplease.dev/"
         },
         {
-          "text": "Happy 17th Birthday to Krebsonsecurity.com",
-          "value": 242,
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+          "text": "Shrooms.md – recreational drugs for your agent",
+          "value": 515,
+          "url": "https://github.com/xraymemory/shrooms.md"
         },
         {
-          "text": "Europe's Electricity, Live",
-          "value": 674,
-          "url": "https://380kv.eu/"
+          "text": "Down the USB-C rabbit hole",
+          "value": 398,
+          "url": "https://chuck.is/usb-c/"
         },
         {
-          "text": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "value": 216,
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+          "text": "Why I love Julia",
+          "value": 135,
+          "url": "https://blog.ofdisorder.de/blogs/006.html"
         },
         {
-          "text": "Japan engineer behind QR code drew inspiration from Go board games with father",
-          "value": 279,
-          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+          "text": "BBB(3, 3) > 10 ↑↑↑ 3",
+          "value": 157,
+          "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
         },
         {
-          "text": "The next wave of software innovation will come from removing layers",
-          "value": 228,
-          "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+          "text": "Card skimmer hiding inside an icon as an invisible 1px image",
+          "value": 99,
+          "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
         },
         {
-          "text": "Why is everyone making the same game?",
-          "value": 489,
-          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+          "text": "Vegetables are now half as nutritious than 60 years ago?",
+          "value": 337,
+          "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-30T07:34:24Z",
+      "fetchedAt": "2026-12-31T07:38:43Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 47253,
+          "value": 47931,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 42113,
+          "value": 42765,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 34420,
+          "value": 34636,
           "url": "https://github.com/anthropics/rattle"
         },
         {
-          "text": "the-shop/mitnc: MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions o",
-          "value": 26181,
-          "url": "https://github.com/the-shop/mitnc"
-        },
-        {
           "text": "anomalyco/blood: A stupidly fast language for building anything.",
-          "value": 24835,
+          "value": 29934,
           "url": "https://github.com/anomalyco/blood"
         },
         {
+          "text": "the-shop/mitnc: MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions o",
+          "value": 26488,
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
           "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 23627,
+          "value": 24414,
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-          "value": 20399,
+          "value": 21298,
           "url": "https://github.com/HuhDept/WinRust"
         },
         {
           "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 20177,
+          "value": 20658,
           "url": "https://github.com/LewisOrton/tailremote"
         },
         {
-          "text": "erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, R",
-          "value": 18817,
-          "url": "https://github.com/erkamyaman/rust-anything"
+          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+          "value": 17192,
+          "url": "https://github.com/rokartur/rscode"
         },
         {
-          "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 16997,
-          "url": "https://github.com/rokartur/rscode"
+          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
+          "value": 15472,
+          "url": "https://github.com/microsoft/FreeHand"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-30T07:34:25Z",
+      "fetchedAt": "2026-12-31T07:38:44Z",
       "error": null,
       "highlights": [
         {
           "text": ".xxx",
-          "value": 433802,
+          "value": 729424,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
           "text": "Avengers: Doomsday",
-          "value": 332375,
+          "value": 314008,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
-          "text": "National Payments Corporation of India",
-          "value": 324263,
-          "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
-        },
-        {
           "text": "King (2026 film)",
-          "value": 310490,
+          "value": 270276,
           "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
         },
         {
+          "text": "National Payments Corporation of India",
+          "value": 236507,
+          "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+        },
+        {
           "text": "Werwulf",
-          "value": 205728,
+          "value": 208736,
           "url": "https://en.wikipedia.org/wiki/Werwulf"
         },
         {
+          "text": "Diógenes (footballer, born 2001)",
+          "value": 156615,
+          "url": "https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)"
+        },
+        {
           "text": "Harry Potter (TV series)",
-          "value": 205443,
+          "value": 155740,
           "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
         },
         {
-          "text": "Cuba",
-          "value": 177047,
-          "url": "https://en.wikipedia.org/wiki/Cuba"
-        },
-        {
-          "text": "Clint Eastwood",
-          "value": 164781,
-          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
-        },
-        {
-          "text": "2026 United States attack on Cuba",
-          "value": 159204,
-          "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-        },
-        {
           "text": "Irandu Vaanam",
-          "value": 157633,
+          "value": 146739,
           "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+        },
+        {
+          "text": "Deaths in 2026",
+          "value": 144943,
+          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+        },
+        {
+          "text": "2027 PDC World Darts Championship",
+          "value": 137087,
+          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
         }
       ]
     }
