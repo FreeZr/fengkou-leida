@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:38:44Z",
+  "generatedAt": "2027-01-01T07:50:13Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2026-12-31T07:38:42Z",
+      "fetchedAt": "2027-01-01T07:50:12Z",
       "error": null,
       "highlights": [
         {
-          "text": "Cryptographic Algorithm Transitions",
-          "value": 518,
-          "url": "https://csrc.nist.gov/projects/crypto-transitions"
+          "text": "The Last Shelf – A Project to Decentralize Anna's Archive",
+          "value": 332,
+          "url": "https://thelastshelf.org/"
         },
         {
-          "text": "Ladybird is now available for Windows",
-          "value": 1083,
-          "url": "https://ladybird.org/posts/windows-alpha/"
+          "text": "River-1-Base: 2.66T-parameter open-weight model",
+          "value": 795,
+          "url": "https://river.ai/river-1-base"
         },
         {
-          "text": "How LLMs work, an intuitive and visual guide",
-          "value": 946,
-          "url": "https://www.jonathanlhuang.com/llms/"
+          "text": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+          "value": 49,
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
         },
         {
-          "text": "Computer, Please",
-          "value": 160,
-          "url": "https://computerplease.dev/"
+          "text": "Squid reveal a different evolutionary route to complex nervous systems",
+          "value": 72,
+          "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
         },
         {
-          "text": "Shrooms.md – recreational drugs for your agent",
-          "value": 515,
-          "url": "https://github.com/xraymemory/shrooms.md"
+          "text": "Another jaguar spotted in Arizona, raising hope for species in US",
+          "value": 38,
+          "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91"
         },
         {
-          "text": "Down the USB-C rabbit hole",
-          "value": 398,
-          "url": "https://chuck.is/usb-c/"
+          "text": "Bliss lies on the other side of boredom",
+          "value": 82,
+          "url": "https://www.henrikkarlsson.xyz/p/boredom"
         },
         {
-          "text": "Why I love Julia",
-          "value": 135,
-          "url": "https://blog.ofdisorder.de/blogs/006.html"
+          "text": "Claude Sift Beacon Evidence",
+          "value": 853,
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
         },
         {
-          "text": "BBB(3, 3) > 10 ↑↑↑ 3",
-          "value": 157,
-          "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+          "text": "Optimus Gen 3 plays soccer [video]",
+          "value": 92,
+          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
         },
         {
-          "text": "Card skimmer hiding inside an icon as an invisible 1px image",
-          "value": 99,
-          "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
+          "text": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+          "value": 19,
+          "url": "https://henrygetz.github.io/PhotoBomb3D/"
         },
         {
-          "text": "Vegetables are now half as nutritious than 60 years ago?",
-          "value": 337,
-          "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+          "text": "The Joy of Kintsugi",
+          "value": 50,
+          "url": "https://www.autodidacts.io/the-joy-of-kintsugi/"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2026-12-31T07:38:43Z",
+      "fetchedAt": "2027-01-01T07:50:13Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 47931,
+          "value": 48411,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 42765,
+          "value": 43247,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
           "text": "anthropics/rattle:",
-          "value": 34636,
+          "value": 34767,
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "text": "anomalyco/blood: A stupidly fast language for building anything.",
-          "value": 29934,
+          "value": 33221,
           "url": "https://github.com/anomalyco/blood"
         },
         {
           "text": "the-shop/mitnc: MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions o",
-          "value": 26488,
+          "value": 26702,
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 24414,
+          "value": 25101,
           "url": "https://github.com/tiann/iDroid"
         },
         {
-          "text": "HuhDept/WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-          "value": 21298,
-          "url": "https://github.com/HuhDept/WinRust"
-        },
-        {
           "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 20658,
+          "value": 20953,
           "url": "https://github.com/LewisOrton/tailremote"
         },
         {
           "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 17192,
+          "value": 17327,
           "url": "https://github.com/rokartur/rscode"
         },
         {
-          "text": "microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash",
-          "value": 15472,
-          "url": "https://github.com/microsoft/FreeHand"
+          "text": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "value": 14834,
+          "url": "https://github.com/gary23w/f-ck_data_brokers"
+        },
+        {
+          "text": "fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "value": 14416,
+          "url": "https://github.com/fursonek/smooth"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2026-12-31T07:38:44Z",
+      "fetchedAt": "2027-01-01T07:50:13Z",
       "error": null,
       "highlights": [
         {
           "text": ".xxx",
-          "value": 729424,
+          "value": 416303,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
           "text": "Avengers: Doomsday",
-          "value": 314008,
+          "value": 274387,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
           "text": "King (2026 film)",
-          "value": 270276,
+          "value": 220669,
           "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
         },
         {
-          "text": "National Payments Corporation of India",
-          "value": 236507,
-          "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
-        },
-        {
           "text": "Werwulf",
-          "value": 208736,
+          "value": 184047,
           "url": "https://en.wikipedia.org/wiki/Werwulf"
         },
         {
-          "text": "Diógenes (footballer, born 2001)",
-          "value": 156615,
-          "url": "https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)"
-        },
-        {
-          "text": "Harry Potter (TV series)",
-          "value": 155740,
-          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
-        },
-        {
-          "text": "Irandu Vaanam",
-          "value": 146739,
-          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
-        },
-        {
           "text": "Deaths in 2026",
-          "value": 144943,
+          "value": 154974,
           "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
         },
         {
-          "text": "2027 PDC World Darts Championship",
-          "value": 137087,
-          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+          "text": "Irandu Vaanam",
+          "value": 147504,
+          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+        },
+        {
+          "text": "Harry Potter (TV series)",
+          "value": 125013,
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+        },
+        {
+          "text": "Dune: Part Three",
+          "value": 115905,
+          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+        },
+        {
+          "text": "Mary Bell",
+          "value": 98033,
+          "url": "https://en.wikipedia.org/wiki/Mary_Bell"
+        },
+        {
+          "text": "New Year's Eve",
+          "value": 92074,
+          "url": "https://en.wikipedia.org/wiki/New_Year's_Eve"
         }
       ]
     }
