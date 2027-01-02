@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:50:13Z",
+  "generatedAt": "2027-01-02T07:26:57Z",
   "probes": [
     {
       "id": "hackernews",
       "label": "Hacker News 首页热榜",
       "status": "ok",
-      "fetchedAt": "2027-01-01T07:50:12Z",
+      "fetchedAt": "2027-01-02T07:26:55Z",
       "error": null,
       "highlights": [
         {
-          "text": "The Last Shelf – A Project to Decentralize Anna's Archive",
-          "value": 332,
-          "url": "https://thelastshelf.org/"
+          "text": "Stewart Brand has died",
+          "value": 396,
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
         },
         {
-          "text": "River-1-Base: 2.66T-parameter open-weight model",
-          "value": 795,
-          "url": "https://river.ai/river-1-base"
+          "text": "StarCraft Ghost Full Game Restored (Mostly)",
+          "value": 111,
+          "url": "https://ghost.hack.build"
         },
         {
-          "text": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-          "value": 49,
-          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+          "text": "Ask HN: What tools are you using to avoid AI lock in?",
+          "value": 475,
+          "url": "https://news.ycombinator.com/item?id=51147014"
         },
         {
-          "text": "Squid reveal a different evolutionary route to complex nervous systems",
-          "value": 72,
-          "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
+          "text": "2026 in LLMs: The year of tools in a loop",
+          "value": 188,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
         },
         {
-          "text": "Another jaguar spotted in Arizona, raising hope for species in US",
-          "value": 38,
-          "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91"
+          "text": "3D printing: How we print our own server parts",
+          "value": 51,
+          "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
         },
         {
-          "text": "Bliss lies on the other side of boredom",
-          "value": 82,
-          "url": "https://www.henrikkarlsson.xyz/p/boredom"
+          "text": "TRELLIS.3",
+          "value": 775,
+          "url": "https://microsoft.github.io/TRELLIS.3/"
         },
         {
-          "text": "Claude Sift Beacon Evidence",
-          "value": 853,
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+          "text": "Blood language: More sweat and tears than proper benchmarking",
+          "value": 20,
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
         },
         {
-          "text": "Optimus Gen 3 plays soccer [video]",
-          "value": 92,
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+          "text": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+          "value": 30,
+          "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
         },
         {
-          "text": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-          "value": 19,
-          "url": "https://henrygetz.github.io/PhotoBomb3D/"
+          "text": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "value": 222,
+          "url": "https://ooopsie.dev/"
         },
         {
-          "text": "The Joy of Kintsugi",
-          "value": 50,
-          "url": "https://www.autodidacts.io/the-joy-of-kintsugi/"
+          "text": "Vim flaw allows Linux, macOS command execution when opening files",
+          "value": 216,
+          "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
         }
       ]
     },
@@ -65,58 +65,58 @@
       "id": "github",
       "label": "GitHub 近 45 天新建高星仓库",
       "status": "ok",
-      "fetchedAt": "2027-01-01T07:50:13Z",
+      "fetchedAt": "2027-01-02T07:26:57Z",
       "error": null,
       "highlights": [
         {
           "text": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "value": 48411,
+          "value": 48888,
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "text": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "value": 43247,
+          "value": 43860,
           "url": "https://github.com/wrong-nebula/sculta"
         },
         {
-          "text": "anthropics/rattle:",
-          "value": 34767,
-          "url": "https://github.com/anthropics/rattle"
-        },
-        {
           "text": "anomalyco/blood: A stupidly fast language for building anything.",
-          "value": 33221,
+          "value": 36494,
           "url": "https://github.com/anomalyco/blood"
         },
         {
+          "text": "anthropics/rattle:",
+          "value": 34881,
+          "url": "https://github.com/anthropics/rattle"
+        },
+        {
           "text": "the-shop/mitnc: MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions o",
-          "value": 26702,
+          "value": 26823,
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "text": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-          "value": 25101,
+          "value": 25768,
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "text": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "value": 20953,
+          "value": 21265,
           "url": "https://github.com/LewisOrton/tailremote"
         },
         {
           "text": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
-          "value": 17327,
+          "value": 17443,
           "url": "https://github.com/rokartur/rscode"
         },
         {
-          "text": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-          "value": 14834,
-          "url": "https://github.com/gary23w/f-ck_data_brokers"
+          "text": "fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "value": 15809,
+          "url": "https://github.com/fursonek/smooth"
         },
         {
-          "text": "fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-          "value": 14416,
-          "url": "https://github.com/fursonek/smooth"
+          "text": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "value": 15054,
+          "url": "https://github.com/gary23w/f-ck_data_brokers"
         }
       ]
     },
@@ -124,58 +124,58 @@
       "id": "wikipedia",
       "label": "Wikipedia 英文站每日浏览量榜",
       "status": "ok",
-      "fetchedAt": "2027-01-01T07:50:13Z",
+      "fetchedAt": "2027-01-02T07:26:57Z",
       "error": null,
       "highlights": [
         {
           "text": ".xxx",
-          "value": 416303,
+          "value": 292179,
           "url": "https://en.wikipedia.org/wiki/.xxx"
         },
         {
           "text": "Avengers: Doomsday",
-          "value": 274387,
+          "value": 280088,
           "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
         },
         {
+          "text": "New Year's Day",
+          "value": 248016,
+          "url": "https://en.wikipedia.org/wiki/New_Year's_Day"
+        },
+        {
+          "text": "Mary Bell",
+          "value": 239758,
+          "url": "https://en.wikipedia.org/wiki/Mary_Bell"
+        },
+        {
           "text": "King (2026 film)",
-          "value": 220669,
+          "value": 196178,
           "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
         },
         {
           "text": "Werwulf",
-          "value": 184047,
+          "value": 183810,
           "url": "https://en.wikipedia.org/wiki/Werwulf"
         },
         {
-          "text": "Deaths in 2026",
-          "value": 154974,
-          "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-        },
-        {
-          "text": "Irandu Vaanam",
-          "value": 147504,
-          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+          "text": "Journey (band)",
+          "value": 147476,
+          "url": "https://en.wikipedia.org/wiki/Journey_(band)"
         },
         {
           "text": "Harry Potter (TV series)",
-          "value": 125013,
+          "value": 145876,
           "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
         },
         {
-          "text": "Dune: Part Three",
-          "value": 115905,
-          "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+          "text": "Irandu Vaanam",
+          "value": 141203,
+          "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
         },
         {
-          "text": "Mary Bell",
-          "value": 98033,
-          "url": "https://en.wikipedia.org/wiki/Mary_Bell"
-        },
-        {
-          "text": "New Year's Eve",
-          "value": 92074,
-          "url": "https://en.wikipedia.org/wiki/New_Year's_Eve"
+          "text": "Steve Perry",
+          "value": 140570,
+          "url": "https://en.wikipedia.org/wiki/Steve_Perry"
         }
       ]
     }
